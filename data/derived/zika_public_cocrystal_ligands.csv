@@ -1,0 +1,294 @@
+pdb,released,comp,smiles,inchikey,hac,doi,year,title
+5GJC,2016-07-20,ATP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O)O)N,ZKHQWZAMYRWXGA-KQYNXXCUSA-N,31,10.1007/s13238-016-0293-2,2016.0,Zika virus NS3 helicase in complex with ATP
+5H4I,2016-12-14,7HQ,c1ccc2c(c1)ncn2CO,IWCRZZKSGBFRSJ-UHFFFAOYSA-N,11,10.1126/science.aai9309,2016.0,Unlinked NS2B-NS3 Protease from Zika Virus in complex with a compound fragment
+5H6V,2017-06-14,7HS,[H]/N=C(\N)/NCCC[C@@H](C=O)NC(=O)[C@H](CCCCN)NC(=O)C,VZSVGUHOHBMCOO-RYUDHWBXSA-N,23,10.1016/j.str.2017.06.006,2017.0,Structure of Zika virus protease in complex with a dipeptide inhibitor
+5IZ7,2016-05-25,NAG,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@H]1O)CO)O)O,OVRNDRQMDRJTHS-FMDGEEDCSA-N,15,10.1038/nature17994,2016.0,Cryo-EM structure of thermally stable Zika virus strain H/PF/2013
+5JRZ,2016-07-06,POP,O[P@@](=O)([O-])O[P@@](=O)(O)[O-],XPPKVPWEQAFLFU-UHFFFAOYSA-L,9,10.1038/nsmb.3258,2016.0,Structure of the NS3 helicase from the French Polynesia strain of the Zika virus
+5K6K,2016-07-06,NAG,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@H]1O)CO)O)O,OVRNDRQMDRJTHS-FMDGEEDCSA-N,15,10.1038/nsmb.3268,2016.0,Zika virus non-structural protein 1 (NS1)
+5KQS,2016-09-14,M7G,C[n+]1cn(c2c1C(=O)NC(=N2)N)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O,SBASPRRECYVBRF-KQYNXXCUSA-O,29,10.1016/j.celrep.2016.08.091,2016.0,Structure of NS5 methyltransferase from Zika virus bound to S-adenosylmethionine and 7-met
+5KQS,2016-09-14,SAM,C[S@@+](CC[C@@H](C(=O)[O-])N)C[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)O,MEFKEPWMEQBLKI-FCKMPRQPSA-N,27,10.1016/j.celrep.2016.08.091,2016.0,Structure of NS5 methyltransferase from Zika virus bound to S-adenosylmethionine and 7-met
+5M2X,2018-06-06,SAH,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CSCC[C@@H](C(=O)O)N)O)O)N,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,26,10.1371/journal.ppat.1007656,2019.0,Crystal structure of the full-length Zika virus NS5 protein (Human isolate Z1106033)
+5M2Z,2018-06-06,SAH,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CSCC[C@@H](C(=O)O)N)O)O)N,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,26,10.1371/journal.ppat.1007656,2019.0,Crystal structure of the full-length Zika virus NS5 protein (Human isolate Z1106033)
+5MFX,2017-01-11,FLC,C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O,KRKNYBCHXYNGOX-UHFFFAOYSA-K,13,,,Zika NS3 helicase:RNA complex
+5MRK,2017-01-25,SFG,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)C[C@H](CC[C@@H](C(=O)O)N)N)O)O)N,LMXOHSDXUQEUSF-YECHIGJVSA-N,27,10.1007/s00705-017-3345-x,2017.0,Structural basis of Zika virus methyltransferase inhibition by sinefungin
+5RHG,2020-06-10,NY7,Cc1ccc(c(c1)NC(=O)CN)OC,SRFLDWOWAGQZAD-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHH,2020-06-10,UQJ,Cn1cc(c(n1)C(F)F)C(=O)N,XNXCINUKGNQCEZ-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHI,2020-06-10,K2M,c1cc(oc1)C(=O)N2CCN(CC2)C(=O)N,TWRIXENNPDTMSQ-UHFFFAOYSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHJ,2020-06-10,T6J,CS(=O)(=O)Cc1[nH]c2ccccc2n1,WCWTYTQSZZWNEW-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHK,2020-06-10,UQM,CC(=O)Nc1ccc(cc1)CC(=O)N,LYRQZGCDFPVILB-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHL,2020-06-10,H04,CCOc1ccccc1N2CCNCC2,FBQIUSDQWOLCNY-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHM,2020-06-10,UQS,c1ccc(c(c1)CNc2c[nH]nc2)F,PDSIYANAENEXNZ-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHP,2020-06-10,7ZC,CN(C)Cc1c[nH]c2c1cc(cc2)OC,GOERTRUXQHDLHC-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHQ,2020-06-10,JFS,c1ccc2c(c1)ncn2c3ccc(cc3)CO,IRZKUEWQJPIBJF-UHFFFAOYSA-N,17,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHR,2020-06-10,UQY,CNC1(CCCC1)C(=O)N,OESOTMQEPBMDID-UHFFFAOYSA-N,10,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHS,2020-06-10,NZ4,CC(=O)c1cccc(c1)NC(=O)N2CCOCC2,GFGGXIIHWJXKMZ-UHFFFAOYSA-N,18,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHT,2020-06-10,LV4,c1ccc(c(c1)NC(=S)N)OC(F)(F)F,HYKOSRYWIURWQI-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHU,2020-06-10,UR7,Cc1ccc(cc1F)CS(=O)(=O)N,BRGBJOARAPZJCN-UHFFFAOYSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHV,2020-06-10,UR4,COCC(=O)Nc1nc(cs1)c2ccccc2,ZSDPCJILFHMGQO-UHFFFAOYSA-N,17,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHO,2020-06-10,UQV,CC(=O)Nc1ccccc1CC(=O)O,BOEMFEOUVXWWNZ-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5M5B,2016-12-28,SAM,C[S@@+](CC[C@@H](C(=O)[O-])N)C[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)O,MEFKEPWMEQBLKI-FCKMPRQPSA-N,27,10.1128/JVI.02202-16,2017.0,Crystal structure of Zika virus NS5 methyltransferase
+5LCV,2016-07-06,NAG,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@H]1O)CO)O)O,OVRNDRQMDRJTHS-FMDGEEDCSA-N,15,10.1038/nature18938,2016.0,Structural basis of Zika and Dengue virus potent antibody cross-neutralization
+5LC0,2016-07-06,6T8,[H]/N=C(/N)\NCCC[C@@H](B1OCC(CO1)O)NC(=O)[C@H](Cc2ccc(cc2)CN)NC(=O)c3ccccc3,DYKCMHQIYUDANF-VXKWHMMOSA-N,37,10.1126/science.aag2419,2016.0,Crystal structure of Zika virus NS2B-NS3 protease in complex with a boronate inhibitor
+5KQR,2016-09-14,SAM,C[S@@+](CC[C@@H](C(=O)[O-])N)C[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)O,MEFKEPWMEQBLKI-FCKMPRQPSA-N,27,10.1016/j.celrep.2016.08.091,2016.0,Structure of NS5 methyltransferase from Zika virus bound to S-adenosylmethionine
+5GS6,2016-10-05,NAG,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@H]1O)CO)O)O,OVRNDRQMDRJTHS-FMDGEEDCSA-N,15,10.15252/embj.201695290,2016.0,Full-length NS1 structure of Zika virus from 2015 Brazil strain
+5RHW,2020-06-10,GV1,Cc1c(sc2c1c(ncn2)N(C)C)C,YFDMPSHJDVETSL-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5RHX,2020-06-10,UR1,Cc1cc(cc(c1)S(=O)(=O)N)F,RMTMZIARFLDIKQ-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+5TMH,2017-02-08,SAH,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CSCC[C@@H](C(=O)O)N)O)O)N,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,26,10.1038/ncomms14763,2017.0,Structure of Zika virus NS5
+5U0B,2017-03-29,SAH,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CSCC[C@@H](C(=O)O)N)O)O)N,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,26,10.1038/ncomms14762,2017.0,Structure of full-length Zika virus NS5
+5U4W,2017-01-11,NAG,CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@H]1O)CO)O)O,OVRNDRQMDRJTHS-FMDGEEDCSA-N,15,10.1038/nsmb.3352,2017.0,Cryo-EM Structure of Immature Zika Virus
+5U4W,2017-01-11,BMA,C([C@@H]1[C@H]([C@@H]([C@@H]([C@@H](O1)O)O)O)O)O,WQZGKKKJIJFFOK-RWOPYEJCSA-N,12,10.1038/nsmb.3352,2017.0,Cryo-EM Structure of Immature Zika Virus
+5ULP,2017-05-17,KB1,c1cc(ccc1CN(CC[C@@H](C(=O)O)N)C[C@@H]2[C@H]([C@H]([C@@H](O2)n3cnc4c3ncnc4N)O)O)F,UBYUMSGWGXUICY-SWQDORGXSA-N,34,10.1038/s41598-017-01756-7,2017.0,Structure of the NS5 methyltransferase from Zika bound to MS2042
+5VIG,2017-05-03,FLC,C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O,KRKNYBCHXYNGOX-UHFFFAOYSA-K,13,10.1016/j.cell.2017.04.024,2017.0,Crystal structure of anti-Zika antibody Z006 bound to Zika virus envelope protein DIII
+5VIM,2017-09-06,SAM,C[S@@+](CC[C@@H](C(=O)[O-])N)C[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)O,MEFKEPWMEQBLKI-FCKMPRQPSA-N,27,10.1107/S2059798317010737,2017.0,Crystal structure of the Zika virus NS5 methyltransferase.
+5WZ1,2017-03-08,SAM,C[S@@+](CC[C@@H](C(=O)[O-])N)C[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)O,MEFKEPWMEQBLKI-FCKMPRQPSA-N,27,10.15252/embj.201696241,2017.0,Crystal structure of Zika virus NS5 methyltransferase bound to S-adenosyl-L-methionine
+5Y4Z,2017-08-30,ANP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)O[P@@](=O)(NP(=O)(O)O)O)O)O)N,PVKSNHVPLWYQGJ-KQYNXXCUSA-N,31,10.1107/S2053230X18003813,2018.0,Crystal structure of the Zika virus NS3 helicase complex with AMPPNP
+5Y6M,2018-07-04,ADP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O)N,XTWYTFMLZFPYCI-KQYNXXCUSA-N,27,10.1096/fj.201701140R,2018.0,Zika virus helicase in complex with ADP-AlF3
+5Y6N,2018-07-04,ADP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O)N,XTWYTFMLZFPYCI-KQYNXXCUSA-N,27,10.1096/fj.201701140R,2018.0,Zika virus helicase in complex with ADP
+5YOD,2018-03-21,BEZ,c1ccc(cc1)C(=O)O,WPYMKLBDIGXBTP-UHFFFAOYSA-N,9,10.1016/j.str.2018.02.005,2018.0,Crystal structure of zika virus NS3 protease in complex with a small molecule inhibitor
+5YOF,2018-03-21,7HS,[H]/N=C(\N)/NCCC[C@@H](C=O)NC(=O)[C@H](CCCCN)NC(=O)C,VZSVGUHOHBMCOO-RYUDHWBXSA-N,23,10.1016/j.str.2018.02.005,2018.0,Crystal structure of zika virus NS3 protease in complex with a dipeptide inhibitor
+6ADY,2019-03-13,ADP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O)N,XTWYTFMLZFPYCI-KQYNXXCUSA-N,27,10.1021/acsinfecdis.8b00214,2019.0,"Crystal structure of the Zika virus NS3 helicase (ADP-Mn2+ complex, form 2)"
+6I7P,2019-04-24,SAH,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CSCC[C@@H](C(=O)O)N)O)O)N,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,26,10.1371/journal.ppat.1007656,2019.0,Crystal structure of the full-length Zika virus NS5 protein (Human isolate Z1106033)
+6KK2,2020-06-17,D9U,[H]/N=C(\N)/N[C@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2ccc(cc2)CNC(=O)CCCNC1=O)CCCCN)CCCCN,NYYOECQKOMJJPT-GSDHBNRESA-N,47,10.1002/cmdc.202000237,2020.0,Crystal structure of Zika NS2B-NS3 protease with compound 2
+6KK3,2020-06-17,DUU,[H]/N=C(\N)/N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2ccc(cc2)CNC(=O)CCCNC1=O)CCCCN)CCCCN,NYYOECQKOMJJPT-NXCFDTQHSA-N,47,10.1002/cmdc.202000237,2020.0,Crystal structure of Zika NS2B-NS3 protease with compound 4
+6KK4,2020-06-17,DE0,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CCNC1=O)CCCCN)CCCCN,FOLKGZITMGKIDB-GVAUOCQISA-N,46,10.1002/cmdc.202000237,2020.0,Crystal structure of Zika NS2B-NS3 protease with compound 9
+6ADX,2019-03-13,ADP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O)N,XTWYTFMLZFPYCI-KQYNXXCUSA-N,27,10.1021/acsinfecdis.8b00214,2019.0,"Crystal structure of the Zika virus NS3 helicase (ADP-Mn2+ complex, form 1)"
+5WZ2,2017-03-08,SAM,C[S@@+](CC[C@@H](C(=O)[O-])N)C[C@@H]1[C@H]([C@H]([C@@H](O1)n2cnc3c2ncnc3N)O)O,MEFKEPWMEQBLKI-FCKMPRQPSA-N,27,10.15252/embj.201696241,2017.0,Crystal structure of Zika virus NS5 methyltransferase bound to SAM and RNA analogue (m7Gpp
+5WZ2,2017-03-08,GTA,C[n+]1cn(c2c1C(=O)NC(=N2)N)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@@](=O)(O)O[P@@](=O)(O)O[P@@](=O)(O)OC[C@@H]4[C@H]([C@H]([C@@H](O4)n5cnc6c5ncnc6N)O)O)O)O,QQOHNVHGNZYSBP-XPWFQUROSA-O,51,10.15252/embj.201696241,2017.0,Crystal structure of Zika virus NS5 methyltransferase bound to SAM and RNA analogue (m7Gpp
+5TPY,2016-12-14,HEZ,C(CCCO)CCO,XXMIOPMDWAUFGU-UHFFFAOYSA-N,8,10.1126/science.aah3963,2016.0,Crystal structure of an exonuclease resistant RNA from Zika virus
+5TFR,2016-10-12,SAH,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CSCC[C@@H](C(=O)O)N)O)O)N,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,26,10.1107/S2053230X17001601,2017.0,Crystal structure of Zika Virus NS5 protein
+6KK6,2020-06-17,DV0,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)[C@H](NC1=O)C)CCCCN)CCCCN,WUGZEUIQIOXIIV-AKAGGGOCSA-N,46,10.1002/cmdc.202000237,2020.0,Crystal structure of Zika NS2B-NS3 protease with compound 16
+6KPQ,2020-06-17,DT0,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CCCNC1=O)CCCCN)CCCCN,YJXCERDQNKQGCK-NXCFDTQHSA-N,47,10.1002/cmdc.202000237,2020.0,Crystal structure of Zika NS2B-NS3 protease with compound 8
+6L4Z,2020-07-15,E5X,c1cc(ccc1CO)C(=O)O,WWYFPDXEIFBNKE-UHFFFAOYSA-N,11,10.1016/j.antiviral.2020.104707,2020.0,Crystal structure of Zika NS2B-NS3 protease with compound 6
+6LD2,2020-08-12,KY3,CO[C@H]1C[C@@H]([C@H](C[C@H]1c2cccs2)C(=O)O)OC,RFIIEINMNPNZEZ-RCWTZXSCSA-N,18,10.1128/JVI.00794-20,2020.0,Zika NS5 polymerase domain
+6LD3,2020-08-19,G8O,COc1cc(c(cc1c2cccs2)C(=O)O)OC,VAKYPMHQCMQOCN-UHFFFAOYSA-N,18,10.1128/JVI.00794-20,2020.0,Zika NS5 polymerase domain
+6LD3,2020-08-19,FB2,c1ccc(cc1)S(=O)(=O)N,KHBQMWCZKVMBLN-UHFFFAOYSA-N,10,10.1128/JVI.00794-20,2020.0,Zika NS5 polymerase domain
+6LD5,2020-08-19,G8L,c1cc2cccnc2c(c1)S(=O)(=O)N,ZTYZEUXZHGOXRT-UHFFFAOYSA-N,14,10.1128/JVI.00794-20,2020.0,Zika NS5 polymerase domain
+6LD5,2020-08-19,G8O,COc1cc(c(cc1c2cccs2)C(=O)O)OC,VAKYPMHQCMQOCN-UHFFFAOYSA-N,18,10.1128/JVI.00794-20,2020.0,Zika NS5 polymerase domain
+6RWZ,2020-07-15,ADP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O)N,XTWYTFMLZFPYCI-KQYNXXCUSA-N,27,10.1021/acscatal.0c04500,2021.0,Structure of Zika virus NS3 helicase in complex with ADP-BeF3
+6S0J,2020-07-15,ADP,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO[P@](=O)(O)OP(=O)(O)O)O)O)N,XTWYTFMLZFPYCI-KQYNXXCUSA-N,27,10.1021/acscatal.0c04500,2021.0,Structure of Zika virus NS3 helicase in complex with ADP-MgF3(H2O)-
+6Y3B,2020-07-08,O7N,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CNC1=O)CCCCN)CCCCN,MJPHQBODCHXACB-VXNXHJTFSA-N,45,10.1002/cmdc.202000237,2020.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7G9K,2023-07-26,S7A,C1CN(CCN1)C(=O)CC(F)(F)F,RUISULBDMIMYAZ-UHFFFAOYSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9L,2023-07-26,ZTQ,C[C@@H](C(=O)O)Oc1ccc(cc1)c2ccccc2,FUPGQEMJIGUBGO-NSHDSACASA-N,18,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9M,2023-07-26,AWD,CN1CCN(CC1)C(=O)Nc2ccc(cc2)F,MDBPFVSVLGYVCQ-UHFFFAOYSA-N,17,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9N,2023-07-26,ZU7,c1cc(ccc1NC(=O)CN2CCNCC2)F,ICEIGLHBKQEEMG-UHFFFAOYSA-N,17,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9O,2023-07-26,Z3H,CS(=O)(=O)N[C@@H]1CCOc2c1cccc2,GLQMCOZZWSNYPN-SECBINFHSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9P,2023-07-26,ZUC,Cc1cccc(c1NC(=O)c2ccncc2F)O,PDGRBWXZTBUJKY-UHFFFAOYSA-N,18,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9S,2023-07-26,ZUW,CC(=O)N1CCOc2ccccc2C1,SCYVZWVJHDZYSQ-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9V,2023-07-26,LHR,CC(=O)Nc1ccc2cn[nH]c2c1,HOQHKYACTYMRFK-UHFFFAOYSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9W,2023-07-26,8C2,Cc1c(c(n[nH]1)C)CNC2CCCCC2,CUPRVIDJDATUMO-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9X,2023-07-26,ZV5,C1C[C@@]2(CNC1)C(=O)NC(=O)N2,PLFDWSDBRBNQLQ-SSDOTTSWSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9Y,2023-07-26,ZV8,CC(C)(C)c1ncc2c(n1)CCNC2,TXNXUFABOGCLLO-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9Z,2023-07-26,ZVB,CC(C)c1cc2c([nH]1)cccn2,OKEHFANNANVSEO-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7GA0,2023-07-26,ZVE,Cn1cc(nc1[C@@H]2CCCNC2)C(F)(F)F,ZPUMPEAGLZCEBQ-SSDOTTSWSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7GA1,2023-07-26,ZVH,c1cscc1[C@@H]2CCC[C@@H]2C(=O)O,GTNCFHPRVUWUBC-IUCAKERBSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7GA2,2023-07-26,YEK,C[C@@]1(CCCN1S(=O)(=O)C)C(=O)OC,APDJGJFQSBOQHM-MRVPVSSYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7GA4,2023-07-26,ZVK,CCc1ccc(cc1)/N=C(/NC)\SCC,ZUMALHSBJIUQMI-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7GA5,2023-07-26,ZVN,c1ccc2c(c1)nc(s2)N3CCNCC3,LLQMZXMBCQNMJV-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7GA6,2023-07-26,YFR,CC1(Oc2cc(c(cc2C(=O)O1)Br)O)C,FOZVJTHORLMHQD-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7GA7,2023-07-26,ZW5,COc1ccc(cc1F)CN2CCNCC2,DOHKJEHZIZZYLD-UHFFFAOYSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7H1H,2024-05-08,NZ1,COc1ccc2c(c1)nc(s2)N,OMIHQJBWAPWLBO-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1J,2024-05-08,JOV,CC(C)(CO)NC(=O)c1cccc(c1)Cl,XZDXDRPMHCVWBK-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1I,2024-05-08,VWJ,CC(C)Nc1[nH]c2ccccc2n1,KRNAPWQWOXYDPY-UHFFFAOYSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7G9T,2023-07-26,ZUZ,COC(=O)CNC(=O)C1CCCCC1,ANWVRESNPYHPKG-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9R,2023-07-26,LL0,c1ccc(c(c1)OC(F)F)S(=O)(=O)N,XDODAVQVIOWLPT-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+7G9Q,2023-07-26,ZUG,CN(C)S(=O)(=O)c1cccnc1,HGZULNNLLFYOFI-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of Zika virus NS3 Helicase in comple
+6LD4,2020-08-19,G8F,COc1cccc(c1)S(=O)(=O)N,VBKIEQKVSHDVGH-UHFFFAOYSA-N,12,10.1128/JVI.00794-20,2020.0,Zika NS5 polymerase domain
+6LD4,2020-08-19,G8O,COc1cc(c(cc1c2cccs2)C(=O)O)OC,VAKYPMHQCMQOCN-UHFFFAOYSA-N,18,10.1128/JVI.00794-20,2020.0,Zika NS5 polymerase domain
+6KK5,2020-06-17,DE6,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)[C@@H](NC1=O)C)CCCCN)CCCCN,WUGZEUIQIOXIIV-WAABAYLZSA-N,46,10.1002/cmdc.202000237,2020.0,Crystal structure of Zika NS2B-NS3 protease with compound 15
+7H1K,2024-05-08,ELQ,CN1CCN(CC1)C(=O)c2ccc(c(c2)F)F,ZCPNSVBDWJVJSY-UHFFFAOYSA-N,17,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1L,2024-05-08,A1AJM,c1cc(ccc1[C@]2(CCCNC2)C(=O)N)F,AQYHAXBZALQJNL-GFCCVEGCSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1M,2024-05-08,A1AJN,c1ccnc(c1)C2(CCCC2)CN,DQSRGJUPRBBWIV-UHFFFAOYSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1N,2024-05-08,U4C,c1ccc2c(c1)C[C@@]3(CCCN3)C(=O)N2,ABOZUPQQWCLVDB-LBPRGKRZSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1N,2024-05-08,W2M,c1ccc2c(c1)C[C@]3(CCCN3)C(=O)N2,ABOZUPQQWCLVDB-GFCCVEGCSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1P,2024-05-08,US7,CS(=O)(=O)c1ccc(cc1)N2CCNCC2,KNQFDOLIXOOIGX-UHFFFAOYSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1Q,2024-05-08,A1AJO,c1cc(sc1)c2[nH]c(nn2)N,XMLRXJVRTGHHIJ-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1R,2024-05-08,A1AJP,CN(C)c1cc(ccn1)CN,FVBLFJODKIHJMW-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1S,2024-05-08,A1AJQ,c1ccc2c(c1)c(ccn2)N3CCNCC3,CGSWRHKBLLDUHO-UHFFFAOYSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1T,2024-05-08,W3S,c1ccn2c(c1)nnc2N,NCZQAIFOXJOCFI-UHFFFAOYSA-N,10,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1U,2024-05-08,A1AJR,c1cc2c(nc1)CCCN2,OALXTMWCXNPUKJ-UHFFFAOYSA-N,10,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1V,2024-05-08,A1AJS,c1ccnc(c1)N2CCC(=O)CC2,CSNJUQMJDHNKHI-UHFFFAOYSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1W,2024-05-08,A1AJT,C[C@@H](CN)N1CCc2c(ccs2)C1,MQKOIUAPLLHABT-QMMMGPOBSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1X,2024-05-08,T6R,CCn1cnc2c1cccc2,WVNMLOGVAVGQIT-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H1Y,2024-05-08,NNK,C[n+]1ccc(cc1)CN,BBCRICAXKQUDPF-UHFFFAOYSA-N,9,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H20,2024-05-08,A1AJV,Cn1c(cc[n+]1C)C=C,RGGYXESXCZRPIW-UHFFFAOYSA-N,9,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H21,2024-05-08,A1AJY,C[n+]1cccc(c1)C=C,WVZHSQIASVAADH-UHFFFAOYSA-N,9,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H22,2024-05-08,YX6,c1c(ncs1)C(=O)N[C@@H]2CCC(=O)NC2,MTDCJLXPYPQTPX-ZCFIWIBFSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H23,2024-05-08,WKY,Cc1cnccc1NC(=O)C,DHUDCBCQKIWLSB-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H24,2024-05-08,A1AJZ,CC1=C(C(=O)NN1)CCO,DJBJHPDVWKRAJB-UHFFFAOYSA-N,10,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H25,2024-05-08,K4R,c1ccc2c(c1)c(n[nH]2)C#N,REHRQXVEAXFIML-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H26,2024-05-08,A1AJ0,Cc1cc2cnn(c2nc1)CC(=O)O,KICZOAAIQKXMFG-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H27,2024-05-08,A1AJ1,CC(=O)NCc1[nH]ccn1,SXKAQLCLHGQXHB-UHFFFAOYSA-N,10,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H28,2024-05-08,A1AJ2,CNc1c2ccccc2ccn1,BILUZSWZYDFPMN-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H29,2024-05-08,Z2F,c1cc2c(cc1S(=O)(=O)N)scn2,KRRLILAOGRCMFH-UHFFFAOYSA-N,13,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2B,2024-05-08,A1AJ3,Cc1nc(sn1)N[C@H]2CCC[C@]2(C)CO,OXBOFYWMHPKHNR-WCBMZHEXSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2G,2024-05-08,ZA9,c1cc(c2cc[nH]c2c1)[C@@H]3CCCNC3,JWMGZQMVMZBMFM-SNVBAGLBSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2H,2024-05-08,A1AJ4,C1CC[C@H]2[C@@H](C1)NC(=N2)CC#N,MTYFPGDPOCYMJB-YUMQZZPRSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2P,2024-05-08,A1AKA,Cc1cnn2c1CNCC2,GHWWEPXDSAHILS-UHFFFAOYSA-N,10,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2R,2024-05-08,GWA,CC(=O)Nc1cccc(c1)NC(=O)COC,ZDALGCTWWSVNDR-UHFFFAOYSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOO,2025-05-28,A1BGX,Cn1cc(cn1)NC(=O)c2ccccc2c3cc(cnc3)OC,IIBHKLQHOHXRCH-UHFFFAOYSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOM,2025-02-26,A1BGH,Cn1cc(nc1[C@H]2CCCNC2)C(F)(F)F,ZPUMPEAGLZCEBQ-SSDOTTSWSA-N,16,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOL,2025-02-26,ZUC,Cc1cccc(c1NC(=O)c2ccncc2F)O,PDGRBWXZTBUJKY-UHFFFAOYSA-N,18,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOK,2025-02-26,O2J,COC[C@H]1CN(CCO1)c2ccccn2,QTYSPYFVCIFIBZ-SNVBAGLBSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOJ,2025-02-26,A1BG6,C[n+]1cccc(c1)Br,HETQOWPCHKBEFO-UHFFFAOYSA-N,8,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2S,2024-05-08,A1AKC,Cn1cc(cn1)NC(=O)c2ccccc2C(F)(F)F,HJOQMJVPFXCEBV-UHFFFAOYSA-N,19,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2Q,2024-05-08,A1AKB,CN(C)C(=O)N1CCNCC1,XMFYMWXCIWIHAC-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2O,2024-05-08,UWD,CNCc1nnc2n1cccc2,UQXCTICEXNDHAR-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2N,2024-05-08,A1AJ9,COc1ccnc(n1)N2CCNCC2,UWNRWWIRIZDKLH-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2M,2024-05-08,A1AJ8,c1cc(cc(c1)F)C(=O)N2CCNCC2,KXFXHXPKGLLUGX-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2L,2024-05-08,TT3,CN(C)C(=O)COc1cccc(c1)F,CEYGCTDHMLPHQC-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2K,2024-05-08,A1AJ7,C[C@@H](C(=O)N)Oc1ccccc1C#N,DQKFGAITHBWHRW-ZETCQYMHSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2J,2024-05-08,K07,CN(C[C@H]1CCOC1)c2c(cncn2)Cl,OYKZBUOZAYBEHE-MRVPVSSYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2I,2024-05-08,T1J,c1ccc(c(c1)CNc2[nH]c3ccccc3n2)O,OCDMDLRMBVJKCG-UHFFFAOYSA-N,18,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2F,2024-05-08,A1AJ6,CS(=O)(=O)NC1CCNCC1,NAEICDPYHCEZMG-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2E,2024-05-08,A1AJ5,C[C@@H](c1cn(nn1)c2ccccc2)N,WHLMWNCAOOBOTJ-QMMMGPOBSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2D,2024-05-08,GWP,c1c(nc([nH]1)C2CC2)C(=O)N,ZIJDZTAYMWKMQH-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2C,2024-05-08,J4Q,CS(=O)(=O)c1nccn1Cc2cscn2,DWPGGNJRLYKHCD-UHFFFAOYSA-N,15,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7H2A,2024-05-08,Z2Z,CS(=O)(=O)c1cccc2c1nccc2,RPUNNHCLJDHINC-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1O,2025-03-05,A1BXH,c1cc2c(ccnc2c(c1)Cl)N,OIXSIWQVJINCRY-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1W,2025-03-05,A1BXO,Cc1cc(c2cccc(c2n1)NC(=O)C3CCC(CC3)N)CO,FESPEQJYTGMRLU-WHWAJLOBSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I20,2025-03-05,A1BXR,Cc1cc(c2cccc(c2n1)CC(=O)N3CC[C@H](C3)N)CO,UTTANBJRNNPSJV-CQSZACIVSA-N,22,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I9N,2025-04-23,A1B85,c1cc(cc(c1)NC(=O)c2cccn3c2nc(c3)CN4CCCC4)CN,CXFHCSHWVXWGOY-UHFFFAOYSA-N,26,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9M,2025-04-23,A1B86,C[C@H](c1ccc(cc1)NC(=O)c2cc(cc(c2)Cl)NC(=O)OCc3ccccc3)N,APASUVIWXFRLJS-OAHLLOKOSA-N,30,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9L,2025-04-23,A1B87,c1ccc(cc1)COC(=O)Nc2cc(cc(c2)Cl)C(=O)Nc3ccc(cc3)CCN,QDSOVDRCRGAQAG-UHFFFAOYSA-N,30,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9K,2025-04-23,A1B88,c1ccc(cc1)COC(=O)Nc2cc(cc(c2)Cl)C(=O)Nc3cccc(c3)CCN,SZPWXNMMDXBSSA-UHFFFAOYSA-N,30,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9J,2025-04-23,A1B89,c1ccc(cc1)COC(=O)Nc2cc(cc(c2)Cl)C(=O)Nc3cccc(c3)CN,PEGKGNYEDPNPGK-UHFFFAOYSA-N,29,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I22,2025-03-05,A1BXV,Cc1cc(c2cccc(c2n1)NC(=O)CCC3CCNCC3)CO,YOACLWXNCLINNH-UHFFFAOYSA-N,24,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I21,2025-03-05,A1BXS,Cc1cc(c2cccc(c2n1)CC(=O)N3CC[C@H](C3)CN)CO,LTNTUVLYAZVEDA-ZDUSSCGKSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1Z,2025-03-05,A1BXQ,Cc1cc(c2cccc(c2n1)Cc3ccccc3C(=O)N4CC[C@H](C4)N)CO,YLEIQVSNUNQEJJ-LJQANCHMSA-N,28,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1Y,2025-03-05,A1BXP,Cc1cc(c2cccc(c2n1)NC(=O)C3CC(C3)N)CO,PWESDAOWBFUXFF-UMSPYCQHSA-N,21,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1V,2025-03-05,A1BXN,c1ccc2c(c1)cncc2N,ISIUXVGHQFJYHM-UHFFFAOYSA-N,11,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1T,2025-03-05,A1BXM,Cc1cc(c2cccc(c2n1)NC(=O)C3CCNCC3)CO,AGNLJARXPNPVNI-UHFFFAOYSA-N,22,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1S,2025-03-05,A1BXL,c1cc2cccnc2c(c1)NC(=O)C3CCNCC3,SKJCEUNRNVCDAV-UHFFFAOYSA-N,19,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1Q,2025-03-05,A1BXJ,CCOC(=O)c1cnc2c(cccc2c1N)C#N,QGBFHTFGHPLYKS-UHFFFAOYSA-N,18,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1P,2025-03-05,A1BXI,Cc1cccc2c1nc(cc2OCC(=O)N)C,DHSQEZOXPZSKGH-UHFFFAOYSA-N,17,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1N,2025-03-05,A1BXG,Cc1ccc(c2c1nccc2)c3c[nH]c(n3)C,CZFYCCZCOKYGFG-UHFFFAOYSA-N,17,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1M,2025-03-05,A1BXF,Cc1cc(c2ccc(c(c2n1)Cl)Cl)N,YOXFYSBUBIJKKS-UHFFFAOYSA-N,14,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1L,2025-03-05,A1BXE,Cc1cccc(c1)C(=O)Nc2cc(ccc2C)N,ICWQDRXFBRYVRL-UHFFFAOYSA-N,18,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I1K,2025-03-05,A1BXC,c1cc2c(ccc(n2)N)c(c1)Cl,LFNYFPRSHXRDDH-UHFFFAOYSA-N,12,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPH,2025-02-26,A1BGS,COc1cc(nc(n1)N2CCNCC2)Cc3ccnc(c3)N4CCNCC4,JUPFIHBGLOTCIX-UHFFFAOYSA-N,27,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPG,2025-02-26,A1BGT,Cc1cnccc1NC(=O)C2=CC=CN(C2=O)C[C@@H]3CCNC3,BAEXPXCEECSBTP-CYBMUJFWSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPF,2025-02-26,A1BG9,Cc1c([nH]c(n1)[C@H]2CCCNC2)C(=O)Nc3ccccn3,XCVYJDDLPGWFGF-NSHDSACASA-N,21,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPE,2025-02-26,A1BGU,CC(C)Nc1[nH]c2cc(ccc2n1)C(=O)Nc3cnn(c3)C,UAGMAIDGXYXCSZ-UHFFFAOYSA-N,22,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPD,2025-02-26,A1BGV,CC(C)Nc1[nH]c2cc(ccc2n1)C(=O)Nc3cc([nH]c3)C(=O)N,NNDZQUVYMKFTSR-UHFFFAOYSA-N,24,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPC,2025-02-26,A1BGW,Cc1c([nH]c(n1)[C@H]2CCCNC2)C(=O)NCc3c[nH]c(n3)C,ZVEYJTBRDUORTQ-NSHDSACASA-N,22,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPB,2025-02-26,A1BGR,CC(C)(CO)NC(=O)c1cc(cc(c1)Cl)NC(=O)C2=CC(=O)N(O2)C,CSQNGCOGZOXVAY-UHFFFAOYSA-N,25,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HPA,2025-02-26,A1BGQ,c1ccc(cc1)C(=O)N[C@@H](Cc2ccc(cc2)CN)C(=O)N3CCCCC3,ZEXKKFHGSAYAJI-FQEVSTJZSA-N,27,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP9,2025-02-26,A1BGP,c1cc(cnc1)[C@H]2CCN(C2)C(=O)c3csc(n3)[C@H]4CCCNC4,HJDDUPBBJQPCON-UHFFFAOYSA-N,24,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP8,2025-02-26,A1BGO,CCC(=O)Nc1cc(cnc1)C(=O)Nc2ccncc2C,ZVXOEORUBXTFDQ-UHFFFAOYSA-N,21,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP7,2025-02-26,A1BGN,Cc1cc(n2c(n1)ncn2)OCc3cc(nc(n3)N4CCNCC4)OC,CGSRTOYWSPEOSW-UHFFFAOYSA-N,26,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP6,2025-02-26,A1BG5,Cc1cnccc1NC(=O)c2ccn3cc(nc3c2)C,FOMZSURVVLMOJM-UHFFFAOYSA-N,20,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP5,2025-02-26,A1BHA,COc1cc(nc(n1)N2CCNCC2)COc3cncnc3,QKQGGPZKCCADEL-UHFFFAOYSA-N,22,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP4,2025-02-26,A1BG4,CNc1ccc(cn1)c2ccccc2C(=O)Nc3cnn(c3)C,WDDHZWPWZGDUBC-UHFFFAOYSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP3,2025-05-28,A1BHB,c1cc(c2cccnc2c1)C(=O)Nc3cnn4c3CNCC4,ALEBBVRGFLOKSV-UHFFFAOYSA-N,22,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP2,2025-02-26,A1BHC,CC(C)(CO)NC(=O)c1cc(cc(c1)Cl)NCc2ccc(c(c2)CN(C)C)O,NMZQZQGOPLMGTE-UHFFFAOYSA-N,28,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP1,2025-02-26,A1BG8,Cc1ncc(cn1)c2ccccc2C(=O)Nc3cnn(c3)C,WYOZJAIIAKMJNP-UHFFFAOYSA-N,22,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HP0,2025-02-26,A1BGL,CS(=O)(=O)c1ccc(cc1NC(=O)c2cccc3c2cccn3)N4CCNCC4,FYNLNQWOIBMINH-UHFFFAOYSA-N,29,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOZ,2025-02-26,A1BGI,Cn1cc(cn1)NC(=O)c2cccc3c2cccn3,RKNPJCYEHJEUDX-UHFFFAOYSA-N,19,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOY,2025-05-28,A1BGJ,CC(C)(CO)NC(=O)c1cc(cc(c1)Cl)/N=C/c2ccc(c(c2)CN(C)C)O,SVLDALLXLLTUSY-FOKLQQMPSA-N,28,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOX,2025-02-26,A1BGK,Cn1cc(cn1)NC(=O)c2ccccc2c3ccc(nc3)OC,FCFUOJDSXTXYGT-UHFFFAOYSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOW,2025-02-26,A1BGL,CS(=O)(=O)c1ccc(cc1NC(=O)c2cccc3c2cccn3)N4CCNCC4,FYNLNQWOIBMINH-UHFFFAOYSA-N,29,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOV,2025-02-26,A1BGM,CC(C)(CO)NC(=O)c1cc(cc(c1)Cl)NCc2csc(n2)CN(C)C,HTINJLWXAVBVIH-UHFFFAOYSA-N,26,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOU,2025-02-26,A1BG3,Cc1cc(cnc1F)c2ccccc2C(=O)Nc3cnn(c3)C,KJYDMCVPVRPDHU-UHFFFAOYSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOT,2025-02-26,A1BG2,Cc1cnccc1NC(=O)c2cccc(c2)c3nccs3,HFFACLLXIVKSBM-UHFFFAOYSA-N,21,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOS,2025-02-26,A1BGY,Cc1cnccc1NC(=O)c2cc(n(c2C)C)C3CC3,SQWXQKIKIAPPEQ-UHFFFAOYSA-N,20,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOR,2025-02-26,A1BG0,Cn1cc(cn1)NC(=O)c2ccccc2c3ccnc(c3)OC,AACDVFMAAOMMMJ-UHFFFAOYSA-N,23,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOQ,2025-02-26,A1BGZ,Cn1cc(cn1)NC(=O)c2ccccc2c3ccnc(c3)COC,QLEJHKGASBJBRV-UHFFFAOYSA-N,24,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7HOP,2025-02-26,A1BGY,Cc1cnccc1NC(=O)c2cc(n(c2C)C)C3CC3,SQWXQKIKIAPPEQ-UHFFFAOYSA-N,20,,,PanDDA analysis group deposition -- Crystal Structure of ZIKV NS2B-NS3 protease in complex
+7I9O,2025-04-23,A1B9O,CC(C)c1[nH]c2cccc(c2n1)C(=O)Nc3cccc(c3)CN,YESKCYOWTDUTOG-UHFFFAOYSA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9P,2025-04-23,A1B9N,c1cc(cc(c1)NC(=O)c2cc(cc(c2)Cl)CN)c3n[nH]nn3,GXTYEIDOIJJIOR-UHFFFAOYSA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9Q,2025-04-23,A1B9L,c1cc2c(cc1N[C@@H](C#N)c3cc(cc4c3cn[nH]4)Cl)CNC2,JYHIVSRGFWRCHH-KRWDZBQOSA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9R,2025-04-23,A1B9M,CC(C)NC(=O)[C@@H](c1cc(cc2c1cn[nH]2)Cl)Nc3ccc4c(c3)CNC4,GVVOHEDOQMGYIG-LJQANCHMSA-N,27,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9S,2025-04-23,A1B9C,c1cc2c(cc1NC(=O)c3cc(cc4c3cc[nH]4)Br)CNC2,BXMKAELKOMHUTP-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9T,2025-04-23,A1B9D,c1ccc2c(c1)cc(cc2C(=O)Nc3ccc4c(c3)CNC4)Br,XJBLHUNGQLAOGU-UHFFFAOYSA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9U,2025-04-23,A1B9E,c1cc2c(cc1N[C@H](c3cc(cc(c3)Cl)C4CC4)C(=O)NCC(F)F)CNC2,ZBDKUHJVDDPOHR-HXUWFJFHSA-N,28,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9V,2025-04-23,A1B9G,c1cc2c(cc1NC(=O)c3cc(cc4c3cn[nH]4)Cl)CNCCO2,NDKXPXSHGRTVLE-UHFFFAOYSA-N,24,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9W,2025-04-23,A1B9F,c1cc2c(cc1NC(=O)c3cc(cc4c3cn[nH]4)F)CNC2,UHVFGIOFMTYLJX-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9X,2025-04-23,A1B8Q,c1cc2c(cc1NC(=O)c3cc(cc4c3nn[nH]4)F)CNC2,DHEAQALHKCHLOS-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9Y,2025-04-23,A1B8P,CCOC(=O)c1c(ocn1)CNC(=O)[C@@H](c2cc(cc(c2)Cl)C3CC3)Nc4ccc5c(c4)CNC5,FRLHDUHTLWZTQY-HSZRJFAPSA-N,35,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7I9Z,2025-04-23,A1B8O,CNC(=O)[C@@H](c1cc(cc2c1cn[nH]2)Cl)Nc3ccc4c(c3)C(=O)OC4,HNZZZCIGBNYXEQ-MRXNPFEDSA-N,26,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA0,2025-04-23,A1B8N,c1cc2c(cc1C(=O)Nc3ccc4c(c3)CNC4)scn2,WOBUXKXPKQOMFV-UHFFFAOYSA-N,21,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA1,2025-04-23,A1B8K,c1cc2c(cc1NC(=O)c3cncc4c3cn[nH]4)CNC2,FSWBAJPFWVZQJQ-UHFFFAOYSA-N,21,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA2,2025-04-23,A1B8J,c1cc2c(cc1NC(=O)c3cc4cc[nH]c4c(c3)F)CNC2,CFIZJVCNXZYYGZ-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA3,2025-04-23,A1B8I,c1cc(c(cc1C(=O)Nc2ccc3c(c2)CNC3)Cl)C#N,ATDUWAOTGSLZQW-UHFFFAOYSA-N,21,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA4,2025-04-23,A1B8H,c1cc(c2c(c1)[nH]cn2)C(=O)Nc3ccc4c(c3)CNC4,CACCFMCUTIQAGX-UHFFFAOYSA-N,21,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA5,2025-04-23,A1B8M,CC1(c2cc(ccc2NC1=O)C(=O)Nc3ccc4c(c3)CNC4)C,WHUUMKMADJLIFG-UHFFFAOYSA-N,24,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA6,2025-04-23,A1B8L,CC(=O)Nc1cccc(n1)C(=O)Nc2ccc3c(c2)CNC3,KQBMXRREZCCFEX-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA7,2025-04-23,A1B8W,c1cc2c(cc1NC(=O)c3cc(cc4c3NC(=O)N4)Br)CNC2,ICDGBAJYMSURGO-UHFFFAOYSA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA8,2025-04-23,A1B8V,Cn1cc2c(cccc2n1)C(=O)Nc3ccc4c(c3)CNC4,PKNKNNODUGYURN-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAA,2025-04-23,A1B8T,c1cc2c(cc1N[C@H](c3cc(cc4c3cn[nH]4)Cl)C(=O)NC5CCOCC5)CNC2,SXMYZXOHVWFIQO-OAQYLSRUSA-N,30,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAB,2025-04-23,A1B8S,c1cc2c(cc1NC(=O)c3cc(ccc3n4cncn4)Cl)CNC2,LLQKJCZAMTUJAP-UHFFFAOYSA-N,24,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAC,2025-04-23,A1B8R,c1cc(c2c(c1)nc([nH]2)C(F)(F)F)C(=O)Nc3ccc4c(c3)CNC4,MCVXKGRMYLXFIV-UHFFFAOYSA-N,25,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAD,2025-04-23,A1B9I,Cc1[nH]c2c(cc(cc2n1)Cl)C(=O)Nc3ccc4c(c3)CNC4,UDLJCSBFJHWTRB-UHFFFAOYSA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAE,2025-04-23,A1B9J,c1cc(c2c(c1)NC(=O)N2)C(=O)Nc3ccc4c(c3)CNC4,HEIBORWUUKURSH-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAF,2025-04-23,A1B9K,CC(C)CNC(=O)[C@@H](c1cc(cc2c1cn[nH]2)Cl)Nc3ccc4c(c3)CNC4,ZYGZLVGHOHVLIF-HXUWFJFHSA-N,28,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAG,2025-04-23,A1B9B,CCCNC(=O)[C@@H](c1cc(cc2c1cn[nH]2)Cl)Nc3ccc4c(c3)CNC4,SXCDIRRWDDNQMG-LJQANCHMSA-N,27,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAH,2025-04-23,A1B84,c1ccc2c(c1)cncc2[C@H](C#N)Nc3ccc4c(c3)CNC4,PZWUNEFUBRWUPG-IBGZPJMESA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAI,2025-04-23,A1B83,c1cc2c(cc(s2)C(=O)Nc3ccc4c(c3)CNC4)nc1,YHOOYPROOXBLEU-UHFFFAOYSA-N,21,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAJ,2025-04-23,A1B82,c1cc2c(cc1NC(=O)c3cc(nc4c3cc[nH]4)Cl)CNC2,RKXOVTZDXJDKEO-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAK,2025-04-23,A1B81,c1cc2c(cc1C(=O)Nc3ccc4c(c3)CNC4)cns2,DYBYRVCDONHDBA-UHFFFAOYSA-N,21,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAL,2025-04-23,A1B80,Cc1ccc(cc1)S(=O)(=O)CNC(=O)[C@@H](c2cc(cc3c2cn[nH]3)Cl)Nc4ccc5c(c4)CNC5,LXTWVGVAFKRLDJ-XMMPIXPASA-N,35,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAM,2025-04-23,A1B8Z,c1cc2c(cc1NC(=O)c3cc(ccc3n4ccnc4)Cl)CNC2,KYVJOSVEUDQHNK-UHFFFAOYSA-N,24,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAN,2025-04-23,A1B8Y,C[C@H]1CC2(CC(C2)(F)F)CN1C(=O)Nc3ccc4c(c3)CNC4,AJUFHWAMJUHFGK-UHFFFAOYSA-N,23,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAO,2025-04-23,A1B8X,c1cc2c(cc1N[C@H](c3cc(cc4c3cn[nH]4)Cl)C(=O)NCC5CCOCC5)CNC2,OJYCZKWLVHSYSN-JOCHJYFZSA-N,31,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IAQ,2025-11-12,A1CD2,CCO[C@H]1C[C@@H](C12CCNCC2)O,WBKRQCLCXTYBRL-IUCAKERBSA-N,13,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102809 from ECBL-9
+7IAR,2025-11-12,A1CD1,Cc1ccc(s1)CCN,VAYWLNRNWZOIAG-UHFFFAOYSA-N,9,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102546 from ECBL-9
+7IAS,2025-11-12,A1CD0,Cc1ccc(o1)C(=O)N,HTLIXYXARPLOIU-UHFFFAOYSA-N,9,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102659 from ECBL-9
+7IAT,2025-11-12,A1CDM,c1ccc2c(c1)CNS2(=O)=O,GVYVHZKTSVDMNT-UHFFFAOYSA-N,11,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102811 from ECBL-9
+7IAV,2025-11-12,A1CDY,Cc1nnc(s1)NC,VJRHHVGPZXCQSS-UHFFFAOYSA-N,8,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102592 from ECBL-9
+7IAW,2025-11-12,WQY,c1ccc2c(c1)cc(cn2)CN,VKKZSJQQRIGUIE-UHFFFAOYSA-N,12,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102818 from ECBL-9
+7IAX,2025-11-12,A1CDX,C1C[C@H](C(C1)(F)F)CCN,OUORFBWHYHZQIN-LURJTMIESA-N,10,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103099 from ECBL-9
+7IAZ,2025-11-12,A1CDV,c1c(cnc(c1C(=O)N)N)Br,INMXVJSODXPGDJ-UHFFFAOYSA-N,11,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103092 from ECBL-9
+7IB0,2025-11-12,A1CDU,c1ccc(cc1)C[C@@H](C(=O)N)O,MGFFSFXUXCGTSF-QMMMGPOBSA-N,12,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102853 from ECBL-9
+7IB1,2025-11-12,A1CDT,c1cc(sc1)C(=O)NCCN,HKAFVQQLGBEDEZ-UHFFFAOYSA-N,11,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102869 from ECBL-9
+7IAY,2025-11-12,A1EHQ,c1ccc(cc1)OCCN,IMLAIXAZMVDRGA-UHFFFAOYSA-N,10,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103107 from ECBL-9
+7IAU,2025-11-12,A1CDZ,CNCCc1ccc(cc1)C#N,HVQQKHKVUWPZKL-UHFFFAOYSA-N,12,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102654 from ECBL-9
+7IAP,2025-04-23,A1B9A,Cn1c2c(cn1)c(cc(n2)C3CC3)C(=O)Nc4ccc5c(c4)CNC5,LNYJGWJCZZHSQQ-UHFFFAOYSA-N,25,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IA9,2025-04-23,A1B8U,c1cc(c2c(c1)onc2N)C(=O)Nc3ccc4c(c3)CNC4,UAVCUMCKBBBMBV-UHFFFAOYSA-N,22,,,Group deposition of ZIKV NS2B-NS3 protease in complex with inhibitors from ASAP Discovery 
+7IB2,2025-11-12,A1CDS,c1ccc(cc1)c2cc(n(n2)CCO)N,VWHSJZHUWWEFAC-UHFFFAOYSA-N,15,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103118 from ECBL-9
+7IB3,2025-11-12,A1CDR,CCn1ccc(c1)CN,VWYWRMVYZDEIPA-UHFFFAOYSA-N,9,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103134 from ECBL-9
+7IB4,2025-11-12,A1CDQ,c1ccc(cc1)O[C@H]2CNC[C@H]2O,KSSRVICONDWLSU-ZJUUUORDSA-N,13,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103292 from ECBL-9
+7IB5,2025-11-12,A1CDP,c1ccc(c(c1)NC2CCNCC2)F,QPTMDHYTCLTFRI-UHFFFAOYSA-N,14,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103238 from ECBL-9
+7IB6,2025-11-12,A1CDO,CNC1Cc2ccccc2C1,SXWZQUCTTOBHJT-UHFFFAOYSA-N,11,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS102680 from ECBL-9
+7IB7,2025-11-12,A1CDN,COc1cccc2c1CNC2,DCDSDKAYJZLMEX-UHFFFAOYSA-N,11,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with fragment EOS103119 from ECBL-9
+7M1V,2021-04-21,YO1,c1c(ccc(c1)S(=O)(=O)Nc2sccn2)/N=N/c3c(cc(c(c3)/N=N/c4ccc(cc4)S(=O)(=O)Nc5sccn5)N)N,BZLWMRWTRRMORD-JWTBXLROSA-N,42,,,Structure of Zika virus NS2b-NS3 protease mutant binding the compound NSC86314 in the supe
+7VLG,2022-08-10,7PZ,[H]/N=C(\N)/N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)[C@H](NC1=O)C(C)C)CCCCN)CCCCN,RGYZTJZNDKRVTG-WDTRASESSA-N,48,10.1021/acs.jmedchem.1c01860,2022.0,Crystal structure of Zika NS2B-NS3 protease with compound MI2201
+7VLH,2022-08-10,7Q3,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@H](NC(=O)CNC(=O)CNC(=O)CNC1=O)CCCCN)CCCCN,WWPJZTJFBPQVSG-RCCFBDPRSA-N,42,10.1021/acs.jmedchem.1c01860,2022.0,Crystal structure of Zika NS2B-NS3 protease with compound MI2219
+7VLI,2022-08-10,7QG,[H]/N=C(\N)/N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CCNC(=O)CNC(=O)CNC1=O)CCCCN)CCCCN,XSPDUESCUCXBJJ-OTWHNJEPSA-N,43,10.1021/acs.jmedchem.1c01860,2022.0,Crystal structure of Zika NS2B-NS3 protease with compound MI2220
+7ZLD,2022-12-28,IY3,[H]/N=C(\N)/N[C@H](CCCCNC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)Cc1cccc(c1)CN)C(=O)N,ZUXRIDXDRJUBMD-VJBWXMMDSA-N,42,10.1002/ardp.202200518,2023.0,Crystal Structure of Unlinked NS2B_NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZNO,2022-06-22,JQI,B([C@H](CC(C)C)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)Cc1cccc(c1)CCC(=O)C(C)NC(=N)N)(O)O,CMFRRGVPVDGVRV-QUCWNPHKSA-N,46,10.1002/cmdc.202200336,2023.0,Crystal Structure of Unlinked NS2B_NS3 Protease from Zika Virus in Complex with Boronate I
+7ZPD,2023-03-22,JVC,[H]/N=C(\N)/N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CNC1=O)CCCCN)Cc3cccc(c3)CN,INGPJUUGYREBHI-PKTNWEFCSA-N,49,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZQF,2023-03-22,JW6,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CNC1=O)Cc3ccc(c(c3)N)O)CCCCN,RKZWERWMSWLYFI-NXCFDTQHSA-N,49,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZTM,2023-03-22,JVU,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)[C@H](NC1=O)CC3CCCCC3)Cc4ccc5ccccc5c4)CCCCN,PWOFAKYENGEQKJ-LQDUMDOSSA-N,58,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZUM,2023-03-22,JN9,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)[C@H](NC1=O)CC3CCCCC3)Cc4c[nH]c5c4cccc5)CCCCN,FYPRNDPBQZMJGG-NZKHRDNMSA-N,57,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZV4,2023-03-22,IBW,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)[C@H](NC1=O)CC3CCCCC3)CCCCN)Cc4cccc(c4)CN,DPTLNWDOXCDXJB-FLLNZLDLSA-N,56,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZW5,2023-05-31,JG0,[H]/N=C(/N)\NCC[C@H]1C(=O)N[C@H](C(=O)NCCCC[C@H](C(=O)NCC(=O)NCc2cccc(c2)CC(=O)N1)N/C(=N/[H])/N)CCCCN,BLTNNRHGYHMJIZ-BDTNDASRSA-N,46,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+8A15,2023-06-14,KPO,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CNC1=O)Cc3ccc4ccccc4c3)CCCCN,NLCKEQZZDLBRBR-YPKYBTACSA-N,51,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+8PEM,2024-06-26,AT9,C[C@]1([C@@H]([C@H](O[C@H]1n2cnc3c2N=C(NC3=O)N)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)F,GFEXCNGIPRYQFE-GITKWUPZSA-N,33,10.1007/s00705-025-06227-3,2025.0,Zika Methyltransferase in complex with AT-9010 and SAH
+8PEM,2024-06-26,SAH,c1nc(c2c(n1)n(cn2)[C@H]3[C@@H]([C@@H]([C@H](O3)CSCC[C@@H](C(=O)O)N)O)O)N,ZJUKTBDSGOFHSH-WFMPWKQPSA-N,26,10.1007/s00705-025-06227-3,2025.0,Zika Methyltransferase in complex with AT-9010 and SAH
+8RS6,2025-11-05,A1H2Z,C[C@H](Cc1ccccc1)[N+]2=C/C(=N\C(=O)Nc3cccc(c3)C(F)(F)F)/ON2,PGKQTFPLIZHIIO-CYBMUJFWSA-O,28,,,Crystal structure of Zika Virus NS2B-NS3 protease in complex with compound 1
+7ZYS,2022-07-13,KNR,[H]/N=C(\N)/N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CNC1=O)CCCCN)CCCC,FYKKPXKNPQGZNM-VXNXHJTFSA-N,44,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZVV,2023-05-24,V7T,[H]/N=C(\N)/N[C@H](CCCCN)C(=O)O,FCYNCKFWUCHGHB-RXMQYKEDSA-N,13,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZVV,2023-05-24,ZAL,C1CCC(CC1)C[C@H](C(=O)O)N,ORQXBVXKBGUSBA-MRVPVSSYSA-N,12,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZVV,2023-05-24,V8N,c1cc(cc(c1)CN)CC(=O)O,OMILONVYAUZURK-UHFFFAOYSA-N,12,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZVV,2023-05-24,4CF,c1cc(ccc1C[C@@H](C(=O)O)N)C#N,KWIPUXXIFQQMKN-VIFPVBQESA-N,14,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZVV,2023-05-24,3CF,c1cc(cc(c1)C#N)C[C@@H](C(=O)O)N,ZHUOMTMPTNZOJE-VIFPVBQESA-N,14,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZQ1,2023-03-22,JVL,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)Cc2cccc(c2)CNC(=O)CNC1=O)Cc3c[nH]c4c3cccc4)CCCCN,NAEFAWNAIOVILE-NHKHRBQYSA-N,50,10.1002/ardp.202400250,2024.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZMI,2022-12-28,IXJ,[H]/N=C(\N)/N[C@H](CCCCNC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)Cc1ccccc1)C(=O)O,XTCNOWZXILHRRG-FDFHNCONSA-N,40,10.1002/ardp.202200518,2023.0,Crystal Structure of Unlinked NS2B_NS3 Protease from Zika Virus in Complex with Inhibitor 
+7ZLC,2022-12-28,IXU,[H]/N=C(\N)/NCCCCCNC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCCN)NC(=O)CC,SINLQTCMIZAAEG-IRXDYDNUSA-N,32,10.1002/ardp.202200518,2023.0,Crystal Structure of Unlinked NS2B_NS3 Protease from Zika Virus in Complex with Inhibitor 
+7VXX,2022-09-14,PBZ,c1cc(ccc1C(=[NH2+])N)N,WPANETAWYGDRLL-UHFFFAOYSA-O,10,10.1016/j.bioorg.2022.106109,2022.0,Zika virus NS2B/NS3 protease bZipro(C143S) in complex with 4-amino benzamidine
+7O2M,2022-04-06,UZZ,[H]/N=C(/N)\N[C@@H]1CCCCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CNC(=O)CNC(=O)CNC1=O)Cc2ccccc2)CCCCN)CCCCN,PQMSGIZCMOTKLV-SSUZURRFSA-N,50,10.1021/acs.jmedchem.1c01860,2022.0,Crystal Structure of Unlinked NS2B-NS3 Protease from Zika Virus in Complex with Inhibitor 
+8UM3,2023-11-01,W41,c1cc(nn2c1nnn2)Cl,RRBQGBYFXZPPAH-UHFFFAOYSA-N,10,,,PanDDA analysis -- Crystal Structure of Zika virus NS3 Helicase in complex with Z203039992
+9QS2,2026-04-15,A1I9X,Cn1cc(cn1)C(=O)NCc2ccccn2,GRJJGBDCRGEUTG-UHFFFAOYSA-N,16,,,Crystal structure of Zika Virus NS2B-NS3 protease in complex with Z100582766
+9QSP,2026-04-15,A1JAB,CC(C)(C)CNc1ccccn1,LDKRDTGJDTXAGK-UHFFFAOYSA-N,12,,,Crystal structure of Zika Virus NS2B-NS3 protease in complex with Z2242050769
+9RM4,2025-07-23,A1JHM,CC(C)(CO)NC(=O)c1cc(cc(c1)Cl)NC(=O)c2ccc([nH]2)CN(C)C,ISSINQXJUZDLQL-UHFFFAOYSA-N,27,,,Crystal Structure of ZIKV NS2B-NS3 protease in complex with ASAP-0015373
+9RM6,2025-07-23,A1JHN,c1cc2c(cc1NC(=O)c3cc(cc4c3cn[nH]4)Cl)CNC2,WHSNUVFYTJYWKN-UHFFFAOYSA-N,22,,,Crystal Structure of ZIKV NS2B-NS3 protease in complex with ASAP-0027808
+9RM7,2025-07-23,A1JHL,Cc1cc(cc(c1)C(F)(F)F)[C@@H](C(=O)NCC(F)F)Nc2ccc3c(c2)CNC3,DXHLVVVVEFLCRN-SFHVURJKSA-N,29,,,Crystal Structure of ZIKV NS2B-NS3 protease in complex with ASAP-0036543
+9Y51,2025-09-17,M0J,C[C@@H](CNC(=O)Nc1ccccc1)O,XEAXHIGGZMUNSO-QMMMGPOBSA-N,14,,,PanDDA analysis -- Crystal Structure of Zika virus NS3 Helicase in complex with Z156351212
+9TPG,2026-01-28,A1H2Z,C[C@H](Cc1ccccc1)[N+]2=C/C(=N\C(=O)Nc3cccc(c3)C(F)(F)F)/ON2,PGKQTFPLIZHIIO-CYBMUJFWSA-O,28,10.1038/s41467-026-68943-x,2026.0,Crystal structure of Zika Virus NS2B-NS3 protease in complex with compound 1
+9RGG,2025-10-29,A1JF2,c1ccc2c(c1)cc(c(n2)O)CNC[C@@H](c3ccc(cc3F)F)O,POJLSDJIUXVBDQ-KRWDZBQOSA-N,24,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with follow-up compound EOS90861 fr
+9RGF,2025-10-29,A1JF3,Cc1ccc(o1)C(=O)NC[C@H](C)N2CCc3c(ccs3)C2,XOVXAOJJTXHVTL-NSHDSACASA-N,21,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with follow-up compound EOS41783 fr
+9RGA,2025-10-29,A1JFZ,Cc1cc(oc1C(=O)N2CCC[C@H]2CNC)C,JLLBQEBBDUVKRO-NSHDSACASA-N,17,10.1039/d5md00684h,2025.0,Crystal structure of Zika NS2B-NS3 protease in complex with follow-up compound EOS87208 fr
+9IBY,2025-12-03,A1I16,Cc1c(c(ncn1)C)c2ccc(nc2)C[n+]3cc(on3)NC(=O)Nc4cccc(c4)C(F)(F)F,JJQASPUODGTFMB-UHFFFAOYSA-O,34,10.1038/s41467-026-68943-x,2026.0,Crystal structure of Zika Virus NS2B-NS3 protease in complex with compound 2
+8V7U,2023-12-20,YDU,Cc1nc(on1)NC(=O)CC2CCCC2,BXPGKHXJBBUYFC-UHFFFAOYSA-N,15,,,PanDDA analysis -- Crystal Structure of Zika virus NS3 Helicase in complex with Z729726784
+8V7R,2023-12-20,YG9,C[C@]1(C(=O)NC(=O)N1)CCc2ccc(cc2)OC,HYRDVXQOZUFAFW-CYBMUJFWSA-N,18,,,PanDDA analysis -- Crystal Structure of Zika virus NS3 Helicase in complex with Z56772132
+8RS7,2025-11-05,A1H3F,Cc1c(c(ncn1)OCCN(C)C)c2ccc(nc2)C[n+]3cc(on3)NC(=O)Nc4cccc(c4)C(F)(F)F,RCCQGUWPTDCULB-UHFFFAOYSA-O,39,10.1021/acs.jmedchem.6c00476,2026.0,Crystal structure of Zika Virus NS2B-NS3 protease in complex with an allosteric inhibitor

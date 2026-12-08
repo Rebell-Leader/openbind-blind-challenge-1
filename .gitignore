@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+work/
+refs/
+tools/
+data/raw/
+*.zip
+*.tar.gz
+.DS_Store

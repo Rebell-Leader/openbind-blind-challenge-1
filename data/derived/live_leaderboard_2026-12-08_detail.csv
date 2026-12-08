@@ -1,0 +1,16 @@
+Rank,Username,Success Rate (%),Submitted,Model Report Link,BiSyRMSD (mean),Successes,PoseBusters Successes,LDDT-PLI Successes,BiSyRMSD Successes
+1,stardust,81,2026-12-07 20:25 UTC,Not submitted,1.1562,162,200,171,162
+22,dungeon_dwellers,70,2026-11-16 13:28 UTC,Not submitted,1.6874,140,200,153,140
+23,wgaussian,69.5,2026-11-11 14:15 UTC,Not submitted,1.6857,139,200,155,139
+36,AmadeusBio,64.5,2026-10-29 09:44 UTC,Not submitted,3.409,129,181,139,129
+39,modeling1213,61.5,2026-10-16 23:31 UTC,Not submitted,2.0177,123,200,136,124
+40,Blind_Protein_Master,61.5,2026-11-05 11:07 UTC,Not submitted,3.6839,123,178,136,123
+44,HJBM2,60.5,2026-10-27 23:06 UTC,Not submitted,2.2345,121,197,136,122
+45,baseline-OpenBind-0,59.5,2026-10-13 15:24 UTC,link,3.2469,119,187,134,119
+47,Singam,58.5,2026-11-17 09:18 UTC,Not submitted,2.0644,117,200,130,121
+49,poserank_router,58.5,2026-11-11 05:42 UTC,link,2.4806,117,199,129,117
+52,mx,56.5,2026-11-10 11:48 UTC,Not submitted,2.6338,113,199,120,113
+64,baseline-AlphaFold3,47.5,2026-10-13 15:25 UTC,link,4.0429,95,183,120,95
+67,baseline-gnina,44.5,2026-10-13 09:59 UTC,link,2.7812,89,199,101,90
+72,baseline-boltz2,29.5,2026-10-13 15:23 UTC,link,6.1001,59,177,67,60
+77,baseline-smina,27,2026-10-13 09:59 UTC,link,3.7534,54,200,63,55

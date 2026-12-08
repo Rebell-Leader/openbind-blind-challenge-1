@@ -1,0 +1,6 @@
+Molecule_Name,SMILES,HAC,site_nn,site_nn_comp,site_nn_class,site_nn_d
+blind_challenge_045,Nc1cnc2ccccc2c1,11,0.5666666666666667,WQY,remote,19.2
+blind_challenge_352,CC(=O)N(C)c1cccc(CN)c1,13,0.4722222222222222,V8N,peripheral,10.9
+blind_challenge_096,O=C([O-])c1cccc(NC(=O)c2cccs2)c1,17,0.4090909090909091,A1CDT,remote,19.1
+blind_challenge_332,NC(=O)Cc1nc2ccccc2[nH]1,13,0.37777777777777777,T1J,peripheral,8.4
+blind_challenge_034,O=C(O)Cc1ccccc1O,11,0.375,V8N,peripheral,10.9

@@ -1,0 +1,17 @@
+id,n_correct,n_conv,n_pb,chosen,status
+blind_challenge_019,4,4,2,s000.pdb,ok
+blind_challenge_025,1,1,0,s000.pdb,no-stereo-correct-sample-passes-posebusters
+blind_challenge_110,15,15,6,s014.pdb,ok
+blind_challenge_132,3,3,2,s000.pdb,ok
+blind_challenge_134,1,1,1,s000.pdb,ok
+blind_challenge_183,6,6,6,s001.pdb,ok
+blind_challenge_186,1,1,1,s000.pdb,ok
+blind_challenge_189,1,1,1,s000.pdb,ok
+blind_challenge_211,9,9,9,s008.pdb,ok
+blind_challenge_225,2,2,2,s000.pdb,ok
+blind_challenge_241,11,11,11,s007.pdb,ok
+blind_challenge_302,1,1,1,s000.pdb,ok
+blind_challenge_337,2,2,2,s000.pdb,ok
+blind_challenge_368,1,1,0,s000.pdb,no-stereo-correct-sample-passes-posebusters
+blind_challenge_385,5,5,4,s000.pdb,ok
+blind_challenge_388,3,3,3,s002.pdb,ok

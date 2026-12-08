@@ -1,0 +1,51 @@
+Rank,Username,Success Rate (%),Submitted,Model Report Link,Significance (CLD),LDDT-PLI (mean),BiSyRMSD (mean),LDDT-LP (mean),Successes,PoseBusters Successes,LDDT-PLI Successes,BiSyRMSD Successes,Proprietary Data,Open Code
+1,stardust,81.2,2026-11-11 10:37 UTC,Not submitted,a,0.9014,1.1818,0.9837,325,400,344,325,No,No
+2,zap!,77.0,2026-11-11 10:48 UTC,Not submitted,b,0.8724,1.4564,0.9835,308,400,330,309,No,No
+3,emsciage,76.0,2026-11-11 16:12 UTC,Not submitted,b,0.8544,1.5475,0.9775,304,400,322,305,No,No
+4,Scigantic,74.2,2026-11-03 23:13 UTC,"<a target=""_blank"" href=""https://scigantic.com/sample/chem-openbind-structures"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","b,c",0.8666,1.5221,0.9814,297,400,327,297,No,Yes
+5,AmadeusBio,74.2,2026-10-29 09:44 UTC,Not submitted,"b,c",0.8623,1.5431,0.9817,297,400,322,297,No,No
+6,"<a target=""_blank"" href=""https://huggingface.co/zhangzhan394340606"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">zhangzhan394340606</a>",73.5,2026-11-11 18:20 UTC,"<a target=""_blank"" href=""https://huggingface.co/zhangzhan394340606/openbind-bc1-method-report"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","b,c,d",0.8618,1.5172,0.9783,294,400,322,294,No,No
+7,ryanlinhvu,72.5,2026-10-29 04:49 UTC,Not submitted,"b,c,d",0.8507,1.6007,0.9786,290,400,313,290,No,No
+8,GiantWizard,71.5,2026-11-11 06:21 UTC,Not submitted,d,0.8523,1.5742,0.9778,286,400,314,286,No,No
+9,"<a target=""_blank"" href=""https://huggingface.co/ruebenkadosh"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">ruebenkadosh</a>",71.5,2026-11-07 18:15 UTC,Not submitted,"c,d",0.8464,1.6935,0.9757,286,399,313,286,No,No
+10,Golden_Eagle,71.5,2026-11-07 20:39 UTC,"<a target=""_blank"" href=""https://huggingface.co/John-Burden/Open_Fold_Challenge"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>",d,0.8345,1.9627,0.9586,286,392,306,286,No,No
+11,Blind_Protein_Master,71.2,2026-11-05 11:07 UTC,Not submitted,"d,e",0.8438,1.7859,0.9682,285,396,314,285,No,No
+12,asparagine,71.0,2026-11-11 20:55 UTC,Not submitted,"c,d,e",0.8434,1.7176,0.9794,284,400,312,285,No,No
+13,tether-triad,70.2,2026-11-06 16:44 UTC,Not submitted,"c,d,e,f",0.8423,1.6922,0.9749,281,400,311,281,No,No
+14,wgaussian,69.5,2026-11-11 14:15 UTC,Not submitted,"d,e,f",0.8488,1.6689,0.9767,278,400,315,278,No,No
+15,KR LAB Bio,68.2,2026-11-06 11:50 UTC,"<a target=""_blank"" href=""https://huggingface.co/krho/openbind-bc1-method-report"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","e,f,g",0.8394,1.7212,0.9776,273,400,307,273,No,No
+16,"<a target=""_blank"" href=""https://huggingface.co/JosephHuang73"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">JosephHuang73</a>",66.8,2026-11-02 15:47 UTC,Invalid link,"f,g",0.8159,1.9136,0.9688,267,400,301,267,No,No
+17,dungeon_dwellers,66.5,2026-11-11 16:30 UTC,Not submitted,"f,g",0.8107,1.9948,0.9711,266,400,294,266,No,No
+18,"<a target=""_blank"" href=""https://huggingface.co/Asidsal11"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">Asidsal11</a>",66.0,2026-11-11 22:23 UTC,Not submitted,"f,g",0.822,1.8625,0.9694,264,400,290,264,No,No
+19,baseline-OpenBind-0,65.0,2026-10-13 15:24 UTC,"<a target=""_blank"" href=""https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial/blob/main/baseline-docs/OPENBIND0_REPORT.md"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","g,h",0.81,1.9901,0.9722,260,400,295,260,No,Yes
+20,"<a target=""_blank"" href=""https://huggingface.co/srx"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">srx</a>",64.2,2026-11-07 07:22 UTC,Not submitted,"g,h,i",0.8044,2.0477,0.9692,257,400,290,258,No,No
+21,mx,60.8,2026-11-10 11:48 UTC,Not submitted,"h,i,j",0.7635,2.3758,0.9714,243,399,256,244,No,No
+22,"<a target=""_blank"" href=""https://huggingface.co/akacwj"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">akacwj</a>",60.2,2026-11-07 00:34 UTC,Not submitted,"h,i,j,k",0.7659,2.4086,0.9728,241,399,265,241,No,No
+23,"<a target=""_blank"" href=""https://huggingface.co/wikke69"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">wikke69</a>",59.8,2026-11-09 15:34 UTC,Not submitted,"i,j,k,l",0.7746,2.1779,0.9488,239,400,260,241,No,No
+24,poserank_router,58.8,2026-11-11 05:42 UTC,"<a target=""_blank"" href=""https://huggingface.co/sayoubjr/openbind-bc1-method-report"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","j,k,l,m,n",0.756,2.3774,0.9649,235,400,256,235,No,No
+25,TOMMY,58.0,2026-11-11 17:20 UTC,Not submitted,"j,k,l,m,n",0.7955,1.9853,0.926,232,400,268,236,No,No
+26,DaBa,58.0,2026-11-11 09:31 UTC,Not submitted,"j,k,l,n",0.7619,2.5827,0.9509,232,390,255,235,No,No
+27,PlayMolecule,57.5,2026-11-11 10:18 UTC,Not submitted,"j,k,l,m,n",0.7628,1.9633,0.8758,230,400,244,248,No,No
+28,singam,56.0,2026-10-24 07:21 UTC,Not submitted,"j,k,l,m,n",0.7752,2.202,0.9742,224,400,257,227,No,No
+29,modeling1213,55.8,2026-10-16 23:31 UTC,Not submitted,"j,k,l,m,n",0.7718,2.2685,0.9734,223,399,257,226,No,No
+30,Cheminfo,55.5,2026-11-11 18:45 UTC,Not submitted,"k,l,m,n,o",0.7841,2.3503,0.9748,222,400,264,223,No,No
+31,"<a target=""_blank"" href=""https://huggingface.co/TeamPrescience"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">TeamPrescience</a>",55.0,2026-11-07 06:56 UTC,Not submitted,"l,m,n,o",0.7362,3.0523,0.9383,220,385,246,221,No,No
+32,HJBM2,54.2,2026-10-27 23:06 UTC,Not submitted,"m,n,o,p",0.7656,2.4704,0.9656,217,396,257,218,No,No
+33,baseline-AlphaFold3,54.2,2026-10-13 15:25 UTC,"<a target=""_blank"" href=""https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial/blob/main/baseline-docs/ALPHAFOLD3_REPORT.md"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","m,n,o,p,q,r",0.7512,2.6485,0.9627,217,397,264,217,No,Yes
+34,"<a target=""_blank"" href=""https://huggingface.co/quantumdolphin"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">quantumdolphin</a>",54.2,2026-10-30 14:04 UTC,Not submitted,"m,n,o,p,q,r",0.691,4.7624,0.8146,217,336,248,218,No,No
+35,pampus,53.5,2026-11-11 07:50 UTC,Not submitted,"m,o,p,q,r",0.6974,4.3744,0.8478,214,348,244,215,No,No
+36,something something drug discovery,51.2,2026-11-11 14:54 UTC,Not submitted,"o,r,s",0.7074,3.6452,0.8975,205,369,230,205,No,No
+37,Silly Simon,49.2,2026-11-11 17:39 UTC,Not submitted,"p,q,t",0.6996,3.7354,0.8934,197,368,224,198,No,No
+38,"<a target=""_blank"" href=""https://huggingface.co/Preservea"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">Preservea</a>",49.0,2026-10-27 17:07 UTC,"<a target=""_blank"" href=""https://huggingface.co/Preservea/Zika/upload/main"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","q,r,s,t",0.6926,2.7886,0.9649,196,400,210,199,No,No
+39,fingercross,47.2,2026-11-09 13:41 UTC,Not submitted,"s,t,u",0.6526,4.2442,0.9209,189,379,205,189,No,No
+40,baseline-gnina,42.8,2026-10-13 09:59 UTC,"<a target=""_blank"" href=""https://github.com/OpenBind-Consortium/openbind-blind-challenge-baseline"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>",u,0.7029,2.754,0.9623,171,399,206,172,No,Yes
+41,lfisher596,29.8,2026-11-07 17:32 UTC,Not submitted,v,0.5531,5.2485,0.9064,119,377,141,119,No,No
+42,baseline-boltz2,29.2,2026-10-13 15:23 UTC,"<a target=""_blank"" href=""https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial/blob/main/baseline-docs/BOLTZ2_REPORT.md"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","v,w",0.5616,4.996,0.9065,117,377,137,119,No,Yes
+43,"<a target=""_blank"" href=""https://huggingface.co/shangmeili"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">shangmeili</a>",28.2,2026-11-02 02:32 UTC,Not submitted,"v,w,x",0.5649,4.8365,0.94,113,391,136,114,No,No
+44,baseline-smina,23.2,2026-10-13 09:59 UTC,"<a target=""_blank"" href=""https://github.com/OpenBind-Consortium/openbind-blind-challenge-baseline"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","w,x,y",0.5595,4.1568,0.9649,93,400,109,94,No,Yes
+45,smina-openmm-refine,23.0,2026-11-10 18:49 UTC,"<a target=""_blank"" href=""https://github.com/igoreduardoai/openbind-blind-challenge-1-methods"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>","w,x,y",0.5507,4.3602,0.9529,92,395,106,92,No,Yes
+46,"<a target=""_blank"" href=""https://huggingface.co/momo00798"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">momo00798</a>",23.0,2026-10-16 16:33 UTC,Not submitted,"x,y",0.5323,4.6841,0.9314,92,386,102,97,No,No
+47,Goodnight,19.0,2026-11-07 14:39 UTC,Not submitted,"y,z",0.3153,11.7645,0.4916,76,205,83,77,No,No
+48,discoverybytes,16.0,2026-11-11 15:19 UTC,Not submitted,z,0.6215,3.5652,0.9505,64,399,90,67,No,No
+49,Mukuhlani,0.0,2026-11-01 18:33 UTC,Not submitted,aa,0.1684,8.7479,0.9649,0,400,0,0,No,No
+50,Novel,0.0,2026-11-11 21:50 UTC,"<a target=""_blank"" href=""https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial"" style=""color: var(--link-text-color); text-decoration: underline;text-decoration-style: dotted;"">link</a>",aa,0.0055,19.7448,0.0166,0,7,0,0,No,No
