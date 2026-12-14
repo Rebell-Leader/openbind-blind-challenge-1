@@ -297,6 +297,12 @@ coordinates collapses that category to zero.
 | `submission_stereofix_D_381fixed_2026-12-09.zip` | C with `blind_challenge_381` corrected; 5 CIP defects, PoseBusters 400/400 |
 | `submission_stereofix_E_all43_2026-12-09.zip` | all 38 stereo repairs + 3 declashed; **0 CIP defects**, PoseBusters 400/400 — the final package |
 
+Against the 70.0% entry (package C), package E changes exactly **six** compounds —
+`blind_challenge_183`, `_210`, `_225`, `_267`, `_340` and `_381` — and only their ligand
+coordinates; the protein is byte-identical in all 400 files. Five are the degenerate centres of
+§6c and the sixth is the double-bond compound the submission bot zeroes. Verified by direct
+comparison of the two archives.
+
 All 400 PDBs in every package: chain A = NS2B (46 res), chain B = NS3 (168 res), chain C =
 ligand as residue `LIG`. All pass the challenge's `validation/structure_validation.py` with
 zero errors.

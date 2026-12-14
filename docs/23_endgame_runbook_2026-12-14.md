@@ -11,9 +11,14 @@ and today.
 ## 0. Submit package E — do this first, it needs no compute
 
 `work/submission_stereofix_E_all43_2026-12-09.zip`, md5 `7c6a742f7191da23720841751888630d`.
-0 CIP defects, PoseBusters 400/400, official validator clean. Fixes `blind_challenge_381`,
-which the bot currently zeroes as `stereo_dbond`. Keep the report link attached.
+0 CIP defects, PoseBusters 400/400, official validator clean. Keep the report link attached.
 Expected +0.5 points, risk ≈ 0. The 12 h window has been open for five days.
+
+Verified against the live package C by direct archive comparison: E changes exactly six
+compounds — 183, 210, 225, 267, 340, 381 — and only their ligand coordinates, with the protein
+byte-identical across all 400 files. 381 is a certain zero today (`stereo_dbond`), so that one
+is free; the other five are the degenerate centres that currently pass on an arbitrary CIP
+call and could flip on any rescore.
 
 ## 1. Competitor scan — what the reports actually support
 
