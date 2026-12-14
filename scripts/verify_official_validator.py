@@ -1,4 +1,4 @@
-import sys, os; sys.path.insert(0, "$PROJECT_ROOT/pbcheck")
+import sys, os; sys.path.insert(0, "/home/claude/pbcheck")
 import csv, sys, warnings
 warnings.filterwarnings("ignore")
 from structure_validation import validate_structure_submission

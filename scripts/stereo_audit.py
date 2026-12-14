@@ -1,3 +1,25 @@
+"""DEPRECATED 2026-12-09 -- use scripts/stereocheck.py (and scripts/verify_submission.py).
+
+This script has two defects that caused real errors:
+
+  1. verdict() compares stereocentre indices from the reference SMILES directly against
+     indices from the pose. AssignBondOrdersFromTemplate returns the TARGET molecule in the
+     target's own atom order, so this is only correct when the two happen to coincide. The
+     rebuilt check maps indices through an explicit substructure match.
+
+  2. Double-bond stereochemistry is never examined: a compound whose only stereo element is a
+     double bond returns "no_stereo" and is skipped entirely. Compound 381 was missed this
+     way. Comparing the RDKit enums directly does not work either -- SMILES parsing yields
+     STEREOE/Z while AssignStereochemistryFrom3D yields STEREOCIS/TRANS, and AddHs can
+     reassign which neighbours count as the stereo atoms, flipping the label.
+
+It also assigns chirality without explicit hydrogens, which made 10 compounds look
+"undetermined" when they were not; adding explicit H with coordinates collapses that
+category to zero.
+
+Kept only so the 2026-12-08 audit outputs remain reproducible. Do not use it for new work.
+"""
+
 """Stereochemistry audit: submitted poses, and every Protenix sample, vs the challenge SMILES.
 
 Usage:

@@ -1,0 +1,39 @@
+name,status,rms,written,minvol,n_tet,n_db,kind,cpd,group
+blind_challenge_014,"ok(r=2,raw=0.94)",1.0281840379510456,True,2.2540741400000024,1,0,genuine inversion,014,failing now
+blind_challenge_015,"ok(r=2,raw=0.31)",0.3276676163971939,True,2.1796402880000034,1,0,genuine inversion,015,failing now
+blind_challenge_025,"ok(r=2,raw=0.57)",0.5812212114344474,True,0.030609200000002,1,0,flattened centre,025,failing now
+blind_challenge_106,"ok(r=2,raw=0.15)",0.1215742003624569,True,0.1781304279999978,1,0,flattened centre,106,failing now
+blind_challenge_158,"ok(r=2,raw=0.97)",0.9372518760023552,True,0.1314033499999976,1,0,flattened centre,158,failing now
+blind_challenge_183,"ok(r=3,raw=0.67)",0.5927404259903029,True,0.1311583530000028,1,0,flattened centre,183,latent (passes now)
+blind_challenge_190,"ok(r=2,raw=0.36)",0.3882038793636006,True,2.2631808300000014,1,0,genuine inversion,190,failing now
+blind_challenge_192,"ok(r=2,raw=0.28)",0.3122031629601424,True,2.325664433000001,1,0,genuine inversion,192,failing now
+blind_challenge_194,"ok(r=2,raw=0.39)",0.352294005485685,True,2.270409626999999,1,0,genuine inversion,194,failing now
+blind_challenge_197,"ok(r=2,raw=0.85)",0.673302875186325,True,2.2079857859999974,1,0,genuine inversion,197,failing now
+blind_challenge_201,"ok(r=2,raw=0.38)",0.38242490921999,True,2.380396366000001,1,0,genuine inversion,201,failing now
+blind_challenge_202,"ok(r=3,raw=1.69)",1.0302301739310664,True,0.0778928760000001,2,0,flattened centre,202,failing now
+blind_challenge_210,"ok(r=2,raw=0.31)",0.3541093024377914,True,0.1311385810000023,1,0,flattened centre,210,latent (passes now)
+blind_challenge_219,"ok(r=2,raw=0.40)",0.4101991530156855,True,2.345085924000005,1,0,genuine inversion,219,failing now
+blind_challenge_225,"ok(r=3,raw=0.82)",0.4439475539347221,True,0.1067198719999993,1,0,flattened centre,225,latent (passes now)
+blind_challenge_251,"ok(r=2,raw=0.21)",0.2200685491939462,True,0.0006414459999991,1,0,flattened centre,251,latent (passes now)
+blind_challenge_267,"ok(r=3,raw=0.39)",0.8100307562789689,True,0.0578859749999983,1,0,flattened centre,267,latent (passes now)
+blind_challenge_269,"ok(r=2,raw=0.24)",0.2425606731607884,True,0.0119146140000009,1,0,flattened centre,269,latent (passes now)
+blind_challenge_272,"ok(r=2,raw=0.21)",0.2557492132143055,True,0.0641120439999956,1,0,flattened centre,272,failing now
+blind_challenge_274,"ok(r=3,raw=0.30)",0.2700566276119404,True,2.466170540999999,1,0,genuine inversion,274,failing now
+blind_challenge_282,"ok(r=2,raw=0.35)",0.3910975488790981,True,2.306232194999998,1,0,genuine inversion,282,failing now
+blind_challenge_286,"ok(r=3,raw=0.40)",0.5539959261352165,True,2.340434398999999,1,0,genuine inversion,286,failing now
+blind_challenge_287,"ok(r=2,raw=0.42)",0.3874867797469609,True,0.0633265959999997,2,0,flattened centre,287,failing now
+blind_challenge_289,"ok(r=2,raw=0.30)",0.3784346286983379,True,2.357721488000001,1,0,genuine inversion,289,failing now
+blind_challenge_337,"ok(r=2,raw=0.16)",0.1400353390385389,True,0.1314529199999988,1,0,flattened centre,337,failing now
+blind_challenge_340,"ok(r=2,raw=0.72)",0.4636777212855729,True,0.0029800079999992,1,0,flattened centre,340,latent (passes now)
+blind_challenge_341,"ok(r=2,raw=0.30)",0.3507901806039434,True,2.2745741389999985,1,0,genuine inversion,341,failing now
+blind_challenge_368,"ok(r=2,raw=0.15)",0.1004733145288246,True,0.0356735879999982,1,0,flattened centre,368,latent (passes now)
+blind_challenge_369,"ok(r=2,raw=0.37)",0.2998528810849575,True,2.264612730000002,1,0,genuine inversion,369,failing now
+blind_challenge_371,"ok(r=2,raw=0.24)",0.3660738557989596,True,2.2489472470000016,1,0,genuine inversion,371,failing now
+blind_challenge_372,"ok(r=2,raw=0.35)",0.3463089592026673,True,2.2889218590000016,1,0,genuine inversion,372,failing now
+blind_challenge_373,"ok(r=2,raw=0.30)",0.3663108532756996,True,2.262972433999999,1,0,genuine inversion,373,failing now
+blind_challenge_381,"ok(r=4,raw=0.26)",1.3072600270242722,True,,0,1,double bond,381,failing now
+blind_challenge_383,"ok(r=2,raw=0.18)",0.1846763096569394,True,0.1173777349999982,1,0,flattened centre,383,latent (passes now)
+blind_challenge_386,"ok(r=2,raw=0.34)",0.3446451556637426,True,2.258400769999997,1,0,genuine inversion,386,failing now
+blind_challenge_390,"ok(r=2,raw=0.31)",0.3605868415340919,True,2.254902318,1,0,genuine inversion,390,failing now
+blind_challenge_392,"ok(r=2,raw=0.40)",0.3941689640842565,True,2.3963355379999998,1,0,genuine inversion,392,failing now
+blind_challenge_395,"ok(r=2,raw=0.59)",0.6733235258702279,True,2.298618804,1,0,genuine inversion,395,failing now

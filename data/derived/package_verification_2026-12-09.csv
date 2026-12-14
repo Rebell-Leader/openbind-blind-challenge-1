@@ -1,0 +1,4 @@
+package,stereo_defects,posebusters,pb_failures,validator,bond_orders
+A_conservative,9,400/400,none,PASS,400/400
+C_recommended,5,400/400,none,PASS,400/400
+B_all38,0,400/400,none,PASS,400/400

@@ -1,11 +1,13 @@
 # OpenBind Blind Challenge 1 — Zika NS2B-NS3 protease
 
 Method, code and working record for the structure-prediction track of the
-[first OpenBind Blind Challenge](https://openbind.uk/news/the-first-openbind-blind-challenge-is-now-live/):
+[first OpenBind Blind Challenge](https://openbind.uk/news/now-live-announcing-the-first-openbind-blind-challenge-zika-virus-ns2b-ns3-protease/):
 predict the bound complex for 400 blinded compounds against the Zika virus NS2B-NS3 protease.
 
-Leaderboard alias **`Blind_Protein_Master`**. Full write-up in
+Leaderboard alias **`avaliev`** (formerly `Blind_Protein_Master`). Full write-up in
 [`METHODS_REPORT.md`](METHODS_REPORT.md).
+
+Live score **70.0%** (140/200), PoseBusters 199/200, as of 2026-12-14.
 
 ## Method in one box
 
@@ -15,13 +17,22 @@ Protenix 2.0.0, checkpoint protenix_base_20250630_v1.0.0
   → 5 seeds × 5 diffusion samples per compound (25 poses)
   → discard samples failing PoseBusters
   → ensemble medoid after CA superposition
-  → ship verbatim
+  → chirality-constrained re-embedding of every defective stereocentre,
+    restrained to the selected pose
+  → protein-field declash of any remaining clash
+  → verify (CIP stereo + PoseBusters + organisers' validator) and ship
 ```
 
-One generator. No template transfer, no docking, no geometry repair — each was built, measured
-and dropped. Those negative results are most of what this repository is for.
+One generator. No template transfer and no docking — both were built, measured and dropped.
+Those negative results are most of what this repository is for. The chemistry repair stage at
+the end was added late and is the single largest gain we made.
 
 ## Headline findings
+
+**Repairing stereochemistry was worth seven points of live score, at zero GPU cost.** Rebuilding
+the defective centre — rather than selecting a different sample, which cannot work when every
+sample shares the defect — took the entry from 63.0% to 70.0%, successes 126 → 140 of 200 and
+PoseBusters successes 181 → 199. The whole stage is RDKit.
 
 **Stereochemistry is the largest single defect in co-folding output, and a geometric success
 criterion will not catch it.** 84 of the 400 challenge compounds have a defined tetrahedral
@@ -59,7 +70,12 @@ aromaticity. Anyone submitting co-folded complexes as PDB should write them.
 Key scripts:
 
 - `select_poses.py` — the production selector: PoseBusters filter, then ensemble medoid after CA superposition
-- `stereo_audit.py` — stereochemistry of submitted poses and of every sample, against the challenge SMILES
+- `stereocheck.py` — CIP-label stereo verification from the pose's own 3D coordinates (replaces `stereo_audit.py`, which is kept only as the record of a bug; see report §6e)
+- `stereofix.py`, `stereofix2.py` — chirality-constrained re-embedding restrained to the shipped pose
+- `clashfix.py` — protein-field declash that cannot undo a chirality fix
+- `verify_submission.py` — the pre-submission gate: CIP stereo, PoseBusters, organisers' validator
+- `loo_common.py`, `tier1a_loo_baseline.py`, `tier1b_refine_protenix.py`, `tier2_resample_probe.py` — the LOO-114 measurement harness, with an exact McNemar test and pre-registered kill criteria
+- `stereo_audit.py` — deprecated, superseded by `stereocheck.py`
 - `reselect_stereo.py` — re-selects from the stereochemically correct subset, importing the selector above rather than reimplementing it
 - `add_ligand_conect.py` — adds bond-order CONECT records without touching coordinates
 - `score_local.py`, `build_benchmark.py` — local scoring and the leave-one-out benchmark
@@ -86,8 +102,16 @@ Scripts expect the challenge CSV at `data/raw/TEST_BLINDED_400.csv` and Protenix
 
 ```bash
 python scripts/select_poses.py work/pred_400 work/sel_400 --smiles-csv data/raw/TEST_BLINDED_400.csv
-python scripts/stereo_audit.py submitted submission.zip data/raw/TEST_BLINDED_400.csv out.csv
 python scripts/add_ligand_conect.py in_dir out_dir data/raw/TEST_BLINDED_400.csv
+python scripts/verify_submission.py submission.zip data/raw/TEST_BLINDED_400.csv
+```
+
+The measurement harness needs OpenStructure on the path and the leave-one-out poses under
+`work/sel_e1c/` with references under `work/e1d/ref/`:
+
+```bash
+python scripts/tier1a_loo_baseline.py --nproc 8      # must reproduce 84/114 before anything else
+python scripts/tier1b_refine_protenix.py --nproc 8
 ```
 
 Protenix 2.0.0 gotchas that cost us time: the subcommand is `pred` not `predict`, the depth flag

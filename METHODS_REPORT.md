@@ -1,20 +1,34 @@
 # OpenBind Blind Challenge 1 — Method Report
 
-**Team / username:** `Blind_Protein_Master`
+**Team / username:** `avaliev` (formerly `Blind_Protein_Master`)
 **Target:** Zika virus NS2B-NS3 protease (closed conformation), 400 blinded compounds
 **Track:** Structure prediction (BiSyRMSD < 1.5 Å AND lDDT-PLI > 0.8 AND PoseBusters pass)
 **Proprietary data:** No   **Open code:** scripts listed below
-**Version:** 2026-12-08b (supersedes 2026-11-07; adds E1d, independent corroboration, stereochemistry, and the resubmission note)
+**Version:** 2026-12-14 (supersedes 2026-12-09; corrects the stereo-check announcement date and
+the CIP reading of the latent centres, adds the 381 fix and package E, the independent
+corroboration from a second template-transfer entrant, and the open work in §9)
 
 ## 1. Summary
 
-A single co-folding generator with cached MSAs and geometric mode selection. No template
-transfer, no docking, no geometry repair — each of those was tried and measured to be
-neutral or harmful, and is reported here as a negative result.
+A single co-folding generator with cached MSAs and geometric mode selection, followed by a
+chemistry repair stage. No template transfer and no docking — both were tried and measured to
+be neutral or harmful, and are reported here as negative results.
 
 Pipeline: Protenix `protenix_base_20250630_v1.0.0` → 5 seeds × 5 diffusion samples per
 compound (25 poses) → discard samples failing PoseBusters → select the ensemble **medoid**
-after CA superposition → ship verbatim.
+after CA superposition → **chirality-constrained re-embedding of every defective stereocentre,
+restrained to the selected pose** → protein-field declash of any remaining clash → verify and
+ship.
+
+The repair stage is the substantive result. Protenix places ligands in the right site
+(lDDT-LP 0.968) but gets stereochemistry wrong at roughly half the centres it is given, and no
+selection rule can fix a defect present in every sample. Rebuilding the centre rather than
+choosing a different sample took the live score from 63.0% to 70.0% — seven points, at zero GPU
+cost, from a stage that is pure RDKit.
+
+As of 2026-12-14 the entry stands at **70.0%** (140/200), PoseBusters 199/200, lDDT-PLI 153/200,
+mean BiSyRMSD 1.7603. Successes equal BiSyRMSD passes exactly, so ligand geometry — not
+chemistry and not the interface — is the only remaining gate.
 
 ## 2. Inputs
 
@@ -37,8 +51,11 @@ only after superposing the protein CA atoms onto a common reference. Among sampl
 PoseBusters, we take the one whose ligand is closest on average to all the others.
 
 Restrained minimisation is applied **only** to poses that already fail PoseBusters, where the
-score is zero regardless; it rescued 7 of 10 at a median 0.128 Å shift. Applying it more
-broadly was measured to cost ~0.96 Å of BiSyRMSD and is not used.
+score is zero regardless; it rescued 7 of 10 at a median 0.128 Å shift. Applying the same
+ligand-only minimisation to poses that already **pass** was measured to cost ~0.96 Å of
+BiSyRMSD for no benefit, so blanket geometry repair is not used. That measurement is about the
+ligand-only variant; a tighter protein-field variant with bounded position restraints is
+untested and is the open question in §9.
 
 ## 4. What we measured and rejected
 
@@ -56,6 +73,7 @@ where used; they measure different regimes.
 | Sampling depth (25 → 100) | correct pose is a minority in 12/12 recoverable cases; medoid tracks the majority | rejected on mechanism |
 | Six selector families (see §5) | none beats the medoid | rejected |
 | PoseBusters repair as an end | our successes already equal our BiSyRMSD passes | not a lever |
+| Blanket ligand-only geometry repair of passing poses | costs ~0.96 Å of BiSyRMSD for no benefit | rejected |
 | Inference settings (recycles 10→20, diffusion steps 200→400) | 84/114 vs 82/114; fixes 5, breaks 3, McNemar p = 0.73 | rejected |
 | Pooling both inference settings (50 samples) | 83/114 — better than neither arm | rejected |
 
@@ -117,55 +135,176 @@ entry and of KR LAB Bio's pipeline A; both sit at 72.5%. Our measurement that it
 Protenix co-folding on post-cutoff compounds (48/114 vs 84/114) is consistent with KR LAB Bio's
 own head-to-head, where co-folding beat their pipeline A 9 to 5 on 24 post-cutoff structures.
 
+A third, independent measurement now agrees. Muj-Yousufi (73.0%, Boltz-2 with pocket
+conditioning plus a holo MCS tether) report a leave-one-out benchmark of 14 2025 RCSB crystals
+in which the tether arm alone reaches **3/14 (21.4%)** under 1.5 Å with a PoseBusters pass,
+median 2.31 Å. That is below our 38.6% for the same class of method, on a different
+implementation and a different benchmark. Template transplantation is now the most-replicated
+negative result in this challenge, and it is still in the pipelines of three entrants above us.
+
+**On what can be learned from the leaderboard.** Of the entrants above us on 2026-12-14, only
+four have published anything: zhangzhan394340606 (77.5%), Muj-Yousufi (73.0%), KR LAB Bio
+(72.5%) and Golden_Eagle (72.5%). The top seven, from 83.0% down to 77.5%, have disclosed no
+method at all. Any claim about "what the winners did" in this challenge is, at the time of
+writing, unfalsifiable.
+
+The one idea in those reports we could not test and would want to: zhangzhan report that
+agreement of **at least three independent model families within about 1.2 Å** is a strong
+predictor of a correct pose, with OpenBind-0 supplying roughly a third of their final poses.
+Every selector we tested (§5) was intra-Protenix, so cross-family agreement is a genuinely
+different signal and the only untested one we are aware of. It needs a second and third
+generator across all 400 compounds, which we did not have time to produce. Our own
+28-compound head-to-head argues against it — OpenBind-0's successes were a strict subset of
+Protenix's, so it is wrong where Protenix is wrong — but that test rests on only 14
+active-site compounds and is too small to settle the question.
+
 ## 6c. Stereochemistry — the largest single defect we found
 
-Protenix gets stereocentres wrong often enough to matter, and PoseBusters `dock` mode does not
-catch it. On this challenge set:
+Protenix gets stereocentres wrong often enough to dominate our score, and PoseBusters `dock`
+mode does not catch it. The organisers announced a separate stereochemistry check on 2026-12-08
+and rescored every submission; a failure zeroes the whole compound. We had measured the defect
+independently, from the outside, before that announcement.
 
-| | count | of 400 |
-|---|---|---|
-| compounds with a defined tetrahedral stereocentre | 84 | 21.0% |
-| with defined double-bond stereo | 1 | 0.3% |
-| submitted pose stereochemically correct | 38 | 9.5% |
-| submitted pose **inverted** | 36 | 9.0% |
-| centre too near-planar for a CIP code to be assigned from 3D | 10 | 2.5% |
+Of the 400 challenge compounds, 84 have a defined tetrahedral stereocentre and 1 has defined
+double-bond stereochemistry. The geometry the model produces is sharply bimodal:
 
-**36 of the 85 stereocentres the model was given came out inverted — 42%.** It is a mode error
-rather than sampling noise: across 25 samples per compound, 30 of the 46 affected compounds
-contain no stereochemically correct sample at all. This is consistent with the bimodality in §5
-— the model is confidently right or confidently wrong — and it is the one failure mode that a
-geometric success criterion can miss entirely, since an inverted centre need not move the ligand
+| flattest centre, \|chiral volume\| | compounds |
+|---|---|
+| **flat (< 0.25)** — planar, CIP code not determined by the geometry | 16 |
+| 0.25 – 2.0 | 0 |
+| **proper sp3 (> 2)** | 68 |
+
+Nothing lies in between. The model either builds a proper tetrahedron or collapses it to
+planar, so the failures are two distinct defects of comparable size: genuine inversions, where
+the centre is well formed but the wrong hand, and flattened centres, which are not stereocentres
+at all and resolve arbitrarily.
+
+This is a mode error, not sampling noise: across 25 samples per compound, 30 of the 46 affected
+compounds contain no stereochemically correct sample. It is consistent with the bimodality in
+§5 — the model is confidently right or confidently wrong — and it is the one failure mode a
+geometric success criterion misses entirely, since an inverted centre need not move the ligand
 centroid far.
 
-Re-selecting the pose from the stereochemically correct subset of the existing samples, using the
-identical rule as the production pipeline (PoseBusters filter, then ensemble medoid after CA
-superposition), recovers 14 compounds:
+**Agreement with the organisers' check.** Our audit of the 2026-12-08 package flagged 29
+compounds; the organisers' submission bot reported 29. Split by how well formed the centre is,
+the residual disagreement disappears:
 
-| | original | stereo-corrected |
-|---|---|---|
-| correct | 38 | 52 |
-| inverted | 36 | 25 |
-| undetermined | 10 | 7 |
+| centre quality | compounds | agreed failures | ours only | theirs only |
+|---|---|---|---|---|
+| proper sp3 (\|vol\| > 2) | 68 | 21 | 0 | 0 |
+| near-planar (\|vol\| < 0.25) | 16 | 5 | 2 | 2 |
 
-Median ligand centroid shift for a swapped pose is 0.15 Å, so in almost every case this is the
-same pose with the stereocentre fixed rather than a different binding mode. The remaining 32
-compounds cannot be repaired from the sample pool.
+On every compound whose stereocentre is actually tetrahedral the two checks agree without
+exception. All disagreements sit on degenerate centres, where neither answer is determined by
+the coordinates. That also means a further 9 compounds were passing on a centre that could
+resolve either way on any rescore — unearned passes, and part of the exposure.
 
-## 6d. Submitted packages
+**A correction to how those nine were described.** They were first called "passing on a coin
+flip", which implies the CIP label was right and only the geometry shaky. Re-read with the
+stricter checker of §6e, two of them (`blind_challenge_267`, `_340`) have a label that reads
+*wrong*, not merely undetermined:
 
-| package | md5 | contents |
-|---|---|---|
-| `submission_protenix25_2026-11-05.zip` | `d63a65995717fdabb7656f48ebc1e873` | the originally scored entry |
-| `submission_protenix25_stereo_2026-12-08.zip` | `1a16829c33c709b6c7aa5984d39e7c3a` | 14 stereo-corrected poses, plus bond-order CONECT throughout |
+| compound | \|chiral volume\| | CIP from 3D | repair displacement |
+|---|---|---|---|
+| 183 | 0.1312 | correct label, degenerate | 0.593 Å |
+| 210 | 0.1311 | correct label, degenerate | 0.354 Å |
+| 225 | 0.1067 | correct label, degenerate | 0.444 Å |
+| 267 | 0.0579 | **R → S** | 0.810 Å |
+| 340 | 0.0030 | **R → S** | 0.464 Å |
 
-All 400 PDBs in both: chain A = NS2B (46 res), chain B = NS3 (168 res), chain C = ligand as
-residue `LIG`. Both pass the challenge's `validation/structure_validation.py` with zero errors
-and PoseBusters at 397/400.
+The caveat cuts both ways: at \|volume\| 0.003–0.13 the CIP call is numerically arbitrary, so
+these are undetermined rather than wrong, and RDKit happens to resolve two of them against us.
+The organisers' scorer could land either way on any rescore. The submission bot reported only
+`blind_challenge_381`, so nothing else failed among the ~200 compounds actually scored; 267 and
+340 may simply not be in the scored half. Package E removes the ambiguity rather than betting
+on it.
+
+## 6d. Repair by chirality-constrained re-embedding
+
+Re-selecting a stereochemically correct pose from the existing sample pool recovers only what
+the generator happened to produce, and on a compound whose samples are all degenerate it
+produces a pose that looks correct to RDKit and still scores zero. We therefore build the
+centre rather than choose it.
+
+For each defective compound: construct the reference topology from the challenge SMILES, which
+carries the correct stereochemistry, and transplant the submitted pose coordinates onto it;
+free only the atoms within two bonds of the defective centre and pin every other heavy atom to
+its submitted position; re-embed with ETKDGv3 and `enforceChirality=True` over 96 seeds; then
+minimise under MMFF with tight position restraints on the pinned atoms and fixed extra points
+for every protein heavy atom within 6 Å, so the repair cannot push the ligand into the protein.
+Keep the candidate with the lowest heavy-atom RMSD to the original pose that comes out both
+correct and properly tetrahedral. Widen the free shell to three then four bonds only if that
+fails.
+
+The same machinery, with every heavy atom free under a soft restraint and the target separation
+ramped until the clash clears, repairs the three remaining `minimum_distance_to_protein`
+failures.
+
+All 38 exposed compounds were repaired. Displacement is small and its floor is structural
+rather than a search limit — raising the seed count from 24 to 96 changed almost nothing:
+
+| defect | n | median displacement | max |
+|---|---|---|---|
+| genuine inversion | 21 | 0.366 Å | 1.03 Å |
+| flattened centre | 16 | 0.371 Å | 1.03 Å |
+| twisted double bond | 1 | — | 0.90 Å |
+
+Because the protein is untouched, ligand displacement is a hard upper bound on the induced
+change in BiSyRMSD.
+
+**Measured effect.** Live success rate went from 63.0% to 70.0% (successes 126 → 140 of 200,
+PoseBusters successes 181 → 199, lDDT-PLI successes 139 → 153). A ceiling of 69.6% had been
+derived beforehand from the published per-entry counts, by assuming repaired compounds convert
+at the rate observed among compounds that were not PoseBusters failures; the realised 70.0% is
+within half a point of it.
+
+Rank moved 39 → 22 on landing (2026-12-09). By 2026-12-14 the same score sits at rank 29 and the
+leader has gone 81.0% → 83.0%: the field resubmitted heavily in the final week, so the rank is a
+moving target in a way the success rate is not.
+
+## 6e. An error worth recording
+
+Our first repair of the one double-bond compound (`blind_challenge_381`) made it worse. The
+bond was twisted 32.5° out of plane, so RDKit would not assign it at all; the repair set it
+planar but on the wrong side, and the organisers' check went from "unassignable" to "assigned,
+and wrong" (`stereo_dbond`).
+
+The cause was not the repair but the test that accepted it. Acceptance compared a torsion
+against a hand-rolled trans/cis rule that shared assumptions with the repair code, so the
+defect passed straight through into a submitted package. Comparing RDKit's bond-stereo enums
+directly does not work either: SMILES parsing yields `STEREOE`/`STEREOZ` while
+`AssignStereochemistryFrom3D` yields `STEREOCIS`/`STEREOTRANS`, and `AddHs` can reassign which
+neighbours count as the stereo atoms, flipping the label.
+
+The replacement (`scripts/stereocheck.py`) asks RDKit to assign CIP labels from the pose's own
+3D coordinates and requires every label to match the reference built from the challenge SMILES.
+It is independent of the repair path and was calibrated in both directions before use: it
+rejects the broken pose and accepts a clean embedding of the same SMILES.
+
+Two further defects in our original audit are documented in `scripts/stereo_audit.py`, now
+deprecated: it compared atom indices across molecules whose atom orders need not correspond,
+and it never examined double-bond stereochemistry at all. Assigning chirality without explicit
+hydrogens also made 10 compounds look "undetermined" when they were not; adding explicit H with
+coordinates collapses that category to zero.
+
+## 6f. Submitted packages
+
+| package | contents |
+|---|---|
+| `submission_protenix25_2026-11-05.zip` | the originally scored entry |
+| `submission_protenix25_stereo_2026-12-08.zip` | 14 re-selected poses, bond-order CONECT throughout |
+| `submission_stereofix_C_recommended_2026-12-09.zip` | 29 re-embedded + 3 declashed + 4 low-cost degenerate centres — the 70.0% entry |
+| `submission_stereofix_D_381fixed_2026-12-09.zip` | C with `blind_challenge_381` corrected; 5 CIP defects, PoseBusters 400/400 |
+| `submission_stereofix_E_all43_2026-12-09.zip` | all 38 stereo repairs + 3 declashed; **0 CIP defects**, PoseBusters 400/400 — the final package |
+
+All 400 PDBs in every package: chain A = NS2B (46 res), chain B = NS3 (168 res), chain C =
+ligand as residue `LIG`. All pass the challenge's `validation/structure_validation.py` with
+zero errors.
 
 The CONECT addition is separate from the stereochemistry fix and changes no coordinates. A PDB
-carries no bond orders, so a ligand written straight from a co-folding model leaves its chemistry
-to whatever reads it. Read with no SMILES template, our original ligands perceive as fully
-saturated — aromatic rings become aliphatic, the amide carbonyl an alcohol:
+carries no bond orders, so a ligand written straight from a co-folding model leaves its
+chemistry to whatever reads it. Read with no SMILES template, our original ligands perceive as
+fully saturated — aromatic rings become aliphatic, the amide carbonyl an alcohol:
 
 | ligand read from the PDB with no SMILES template | original | with bond-order CONECT |
 |---|---|---|
@@ -182,11 +321,57 @@ recommend anyone submitting co-folded complexes in PDB format write them.
   must be given explicitly — the default resolves to a *different* checkpoint
   (`protenix_base_default_v1.0.0`) than the one used here.
 - `LAYERNORM_TYPE=native` is required without a CUDA toolchain.
-- Scoring uses OpenStructure 2.12.0 and PoseBusters 0.6.5; a self-control of reference
-  structures against themselves gives 28/28 success, mean BiSyRMSD 0.0000, lDDT-PLI 1.0000.
+- Scoring uses OpenStructure 2.12.0 and PoseBusters 0.6.5 / RDKit 2026.09.3; a self-control of
+  reference structures against themselves gives 28/28 success, mean BiSyRMSD 0.0000,
+  lDDT-PLI 1.0000.
+- The 28-structure post-cutoff benchmark is dominated by remote-site ligands (21 of 28 bind
+  away from the active site), so its whole-set success rate is not a proxy for challenge
+  performance; read it per site.
+- Every package must pass `scripts/verify_submission.py`, which runs the CIP stereo check,
+  PoseBusters and the organisers' validator, before it is submitted. These checks are
+  deliberately independent of the repair code; see §6e for why that matters.
 
 ## 8. Code
 
-`select_poses.py`, `score_local.py`, `package_submission.py`, `rescue_pb_failures.py`,
-`per_sample_table.py`, `smina_rescore.py`, `score_diffdock.py`, `e1_template_loo.py`,
-`e1b_template_loo.py`, `build_benchmark.py`, `make_queries.py`.
+Pipeline: `select_poses.py`, `package_submission.py`, `make_queries.py`, `build_benchmark.py`,
+`add_ligand_conect.py`.
+Scoring: `score_local.py`, `ostscore.py`, `per_sample_table.py`, `smina_rescore.py`,
+`score_diffdock.py`.
+Stereochemistry and repair: `stereocheck.py` (verification), `stereofix.py` /
+`stereofix2.py` (chirality-constrained re-embedding), `clashfix.py` (protein-field declash),
+`verify_submission.py` (pre-submission gate), `reselect_stereo.py`.
+Measurement harness: `loo_common.py` (the LOO-114 instrument and an exact McNemar test),
+`tier1a_loo_baseline.py` (baseline rescore), `tier1b_refine_protenix.py` (protein-field
+refinement sweep), `tier2_resample_probe.py` (resampling falsification probe).
+Template-transfer experiments: `e1_template_loo.py`, `e1b_template_loo.py`,
+`e1d_protein_field_min.py`, `build_flavi_templates.py`.
+Second generator: `run_openfold_fork.py`.
+Deprecated: `stereo_audit.py` (see §6e).
+
+## 9. Open work, and what we would do with more time
+
+Stated as open questions rather than results, because none of it was finished before the close.
+
+**Protein-field refinement of our own poses.** E1d built restrained minimisation in a fixed
+protein field and ran it only on template-transfer poses (38.6% → 42.1%, exact McNemar
+p = 0.22). It was never applied to the poses we ship. The target is specific: 153 of 200
+compounds clear lDDT-PLI while 140 clear BiSyRMSD, so 13 are right-site, right-contacts and
+marginally off on geometry. The prior is against it — §4 records that blanket *ligand-only*
+repair of passing poses costs ~0.96 Å — but the protein-field variant with bounded position
+restraints is a different operation and is cheap to falsify. `tier1b_refine_protenix.py` runs
+six arms with one pre-registered as confirmatory at p < 0.05 and the rest judged at Bonferroni
+0.05/6, with hard stereo and PoseBusters guards and fallback to the shipped pose.
+
+**Cross-family consensus.** See §6b. The untested signal, and the one we would spend a fresh
+week on first.
+
+**Resampling.** §5 claims that where the medoid fails, no sample in the ensemble is correct.
+That claim carries weight in this report and deserves a direct attempt at falsification rather
+than an argument from mechanism. `tier2_resample_probe.py` samples failing LOO targets far
+deeper, with a pre-registered kill criterion.
+
+**Fine-tuning.** The offline package is built and validated but was never run. We judge it the
+wrong lever for this challenge: the qualitative defect that justified it (§6c) turned out to be
+repairable post-hoc for zero GPU cost, KR LAB Bio measured a +5.2 backtest gain decaying to
++0.5 live on this exact target, and the one disclosed pure Protenix fine-tune on the board
+scores 69.5%, below this entry.
