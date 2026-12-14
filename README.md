@@ -100,6 +100,10 @@ Scripts expect the challenge CSV at `data/raw/TEST_BLINDED_400.csv` and Protenix
 `work/pred_400/<compound>/seed_<n>/predictions/`. Core dependencies: `protenix==2.0.0`,
 `rdkit`, `posebusters==0.6.5`, `gemmi`, `openstructure==2.12.0` for local scoring.
 
+Two paths are configurable by environment variable rather than hard-coded:
+`CHALLENGE_SMILES_CSV` (default `data/raw/TEST_BLINDED_400.csv`) and `PBCHECK_DIR`, which
+should point at the directory containing the organisers' `structure_validation.py`.
+
 ```bash
 python scripts/select_poses.py work/pred_400 work/sel_400 --smiles-csv data/raw/TEST_BLINDED_400.csv
 python scripts/add_ligand_conect.py in_dir out_dir data/raw/TEST_BLINDED_400.csv

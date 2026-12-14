@@ -101,7 +101,7 @@ Hardware notes that matter:
   --triangle_multiplicative torch` and dbs ~16, which roughly doubles step time. With Kaggle's
   12 h session cap and 30 GPU-h/week, one fold is a tight single session with no restart room.
   Workable but the worst option of the three.
-- **RunPod A100-40GB**: the cleanest paid path and now reachable via MCP from this session.
+- **RunPod A100-40GB**: the cleanest paid path, and scriptable end to end.
 
 Four engineering gaps remain unresolved and are the real risk, not the money: the custom dataset
 registration in the Protenix data config (the main unverified glue), the training MSA layout,

@@ -6,7 +6,7 @@ warnings.filterwarnings("ignore")
 from rdkit import Chem, RDLogger
 RDLogger.DisableLog("rdApp.*")
 from posebusters import PoseBusters
-smiles={r["Molecule_Name"]:r["SMILES"] for r in csv.DictReader(open('/mnt/user-data/uploads/blind_challenge_zika/data/raw/TEST_BLINDED_400.csv'))}
+smiles={r["Molecule_Name"]:r["SMILES"] for r in csv.DictReader(open(os.environ.get("CHALLENGE_SMILES_CSV", "data/raw/TEST_BLINDED_400.csv")))}
 NAMES=sorted(smiles)[:100]
 def parts(p):
     lig,prot,con=[],[],[]

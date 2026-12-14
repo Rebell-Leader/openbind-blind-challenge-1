@@ -16,7 +16,7 @@ RCOV = {"H":0.31,"C":0.76,"N":0.71,"O":0.66,"F":0.57,"S":1.05,"CL":1.02,"BR":1.2
 
 SUB = "sub"
 smiles = {r["Molecule_Name"]: r["SMILES"]
-          for r in csv.DictReader(open('/mnt/user-data/uploads/blind_challenge_zika/data/raw/TEST_BLINDED_400.csv'))}
+          for r in csv.DictReader(open(os.environ.get("CHALLENGE_SMILES_CSV", "data/raw/TEST_BLINDED_400.csv")))}
 
 
 def lig_atoms(path):
