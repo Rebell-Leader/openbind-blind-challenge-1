@@ -26,6 +26,7 @@ point of keeping them.
 | 21 | package C lands at 70.0%; the `blind_challenge_381` error; packages D/E |
 | 22 | endgame plan after the repair |
 | 23 | final runbook, competitor scan, and the open measurements |
+| 24 | package E result: 70.5%, and the degenerate-centre trade resolved |
 
 Numbers 02 and 07 are omitted: they concern unrelated work and a survey of tooling outside this
 challenge. The E1 template-transfer result that 07 reported is in `METHODS_REPORT.md` §4 and in

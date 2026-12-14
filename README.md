@@ -7,7 +7,7 @@ predict the bound complex for 400 blinded compounds against the Zika virus NS2B-
 Leaderboard alias **`avaliev`** (formerly `Blind_Protein_Master`). Full write-up in
 [`METHODS_REPORT.md`](METHODS_REPORT.md).
 
-Live score **70.0%** (140/200), PoseBusters 199/200, as of 2026-12-14.
+Live score **70.5%** (141/200), rank 25, as of 2026-12-14.
 
 ## Method in one box
 
