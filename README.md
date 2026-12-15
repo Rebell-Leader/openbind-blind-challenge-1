@@ -46,7 +46,10 @@ contain *no* stereochemically correct sample, so it is a mode error rather than 
 leave-one-out benchmark; a perfect selector over the identical samples reaches 96/114. Nothing
 recovers the gap — not model confidence, ipTM, Vina/smina affinity, ligand burial, pLDDT, or an
 18-feature gradient-boosted combination evaluated out-of-fold. Per target, correctness is
-bimodal: where the medoid succeeds a median 94% of samples are correct, where it fails 0%.
+close to bimodal: where the medoid succeeds a median 94% of samples are correct, and where it
+fails usually none are. December's audit qualifies the "none" — in ten of 101 valid scored
+public examples a correct sample is present and we do not pick it, nine of them fragments, and
+a pre-registered rule aimed at exactly those ten made the benchmark worse. See report §9.
 
 **Template transfer loses to co-folding here.** 38.6% against 73.7% on the same 114 targets,
 and adding protein-field restrained minimisation only brings it to 42.1%.

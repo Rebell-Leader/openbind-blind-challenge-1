@@ -1,0 +1,13 @@
+# Public benchmark experiment | 15 December 2026
+
+This is a development experiment with previously inspected examples. It cannot authorize a competition submission. We will not tune the rule after observing its scores.
+
+**Question.** Does support from related public compounds improve the selected answer over the original Protenix medoid? Can a second family improve the decision on the later panel?
+
+* Use the archived Protenix ensembles on all 114 original public targets as development data. Use the 23 additional later targets, excluding the five overlapping cases, with Protenix and OpenBind-0 as a time-based diagnostic. No blind compounds. Leave the existing choice in place on invalid inputs and on compounds larger than 17 heavy atoms. Report all cases, with a separate breakdown of fragment decisions.
+* Build one shared reference frame from the public 29HN structure. Use the three most similar different public ligands with Tanimoto similarity at least 0.30 (radius-2 Morgan, 2048 bits), released by 30 June 2025. Exclude the target PDB, its molecular connectivity and its nonempty Murcko scaffold. Use distinct molecular connectivities. Exclude multi-copy alignments where the mapped ligand belongs to a different copy. Require at least two analogues or abstain.
+* For each archived, stereo-valid prediction, define series support as the share of selected public analogue centroids within 2 Å. Define family support as the mean across the two families of each family's fraction of stereo-valid predictions within 1.2 Å symmetry-aware RMSD. Each family has equal weight. The incumbent retains ties. All proposed switches must pass PoseBusters on the serialized file.
+* Compare incumbent, series support alone, family support alone and the mean of both signals. Family and combined arms apply only to the two-family panel. Require an absolute improvement of at least 0.20 in support relative to the incumbent. Use the first eligible proposal in descending support order, resolving ties by smaller displacement from the incumbent and then file order. Do not select with the scorer or filter on known failures.
+* Write choices before using reference structures. Score paired outcomes with the same checks for both sides. Report improvements, losses and neutral switches, and a 95% percentile interval for net percentage-point change from resampling whole scaffold groups 10,000 times (seed 20261215). Group acyclic molecules together. No training or threshold search. The 23 later examples have been inspected before and are not an untouched confirmation panel.
+
+Continue only if there are new wins, net gain and a positive lower bound on separate evidence. Otherwise retain E and document the limitation.

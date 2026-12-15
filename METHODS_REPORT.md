@@ -4,9 +4,10 @@
 **Target:** Zika virus NS2B-NS3 protease (closed conformation), 400 blinded compounds
 **Track:** Structure prediction (BiSyRMSD < 1.5 Å AND lDDT-PLI > 0.8 AND PoseBusters pass)
 **Proprietary data:** No   **Open code:** scripts listed below
-**Version:** 2026-12-14 (supersedes 2026-12-09; corrects the stereo-check announcement date and
-the CIP reading of the latent centres, adds the 381 fix and package E, the independent
-corroboration from a second template-transfer entrant, and the open work in §9)
+**Version:** 2026-12-15 (supersedes 2026-12-14; rewrites §9 with four rejected experiments
+— protein-field refinement, higher-compute inference, cross-family consensus and fragment
+selection from public-series support — plus a scoring error found in our own benchmark harness
+and a correction to §5. None of it changed the submitted package.)
 
 ## 1. Summary
 
@@ -362,32 +363,84 @@ refinement sweep), `tier2_resample_probe.py` (resampling falsification probe).
 Template-transfer experiments: `e1_template_loo.py`, `e1b_template_loo.py`,
 `e1d_protein_field_min.py`, `build_flavi_templates.py`.
 Second generator: `run_openfold_fork.py`.
+December audit (§9): `endgame_audit.py` (reconciles the LOO-114 endpoints and the six
+refinement arms), `endgame_pool_audit.py` (replays the production selector over the archived
+sample pools), `endgame_diagnostics.py`, `endgame_agreement.py` (the cross-family rule),
+`series_support_experiment.py` (the pre-registered fragment rule of §9, split into a `prep`
+phase that never reads a reference and a `score` phase that does),
+`check_instrument_rdkit.py` (reproduces the archived PoseBusters and CIP labels before any
+archived score is reused).
 Deprecated: `stereo_audit.py` (see §6e).
 
-## 9. Open work, and what we would do with more time
+## 9. What we tried after the first version of this report
 
-Stated as open questions rather than results, because none of it was finished before the close.
+The previous version of §9 listed four open questions. Two of them were run on 14–15 December,
+together with two experiments that were not on the list. All were rejected on their own
+pre-registered rules, and none changed the submitted package. They are recorded here because
+the measurements are the useful part.
 
-**Protein-field refinement of our own poses.** E1d built restrained minimisation in a fixed
-protein field and ran it only on template-transfer poses (38.6% → 42.1%, exact McNemar
-p = 0.22). It was never applied to the poses we ship. The target is specific: 153 of 200
-compounds clear lDDT-PLI while 140 clear BiSyRMSD, so 13 are right-site, right-contacts and
-marginally off on geometry. The prior is against it — §4 records that blanket *ligand-only*
-repair of passing poses costs ~0.96 Å — but the protein-field variant with bounded position
-restraints is a different operation and is cheap to falsify. `tier1b_refine_protenix.py` runs
-six arms with one pre-registered as confirmatory at p < 0.05 and the rest judged at Bonferroni
-0.05/6, with hard stereo and PoseBusters guards and fallback to the shipped pose.
+One of them qualifies §5. That section argues that where the medoid fails, no sample in the
+ensemble is correct. On the 101 valid, numerically scored public examples that is wrong in ten
+cases: an archived sample passes every check. The ceiling §5 describes is real, but it is a
+ceiling on *selection*, not on what the ensemble contains. The rest of this section is mostly
+the record of failing to reach it.
 
-**Cross-family consensus.** See §6b. The untested signal, and the one we would spend a fresh
-week on first.
+**A scoring error in our own harness, found first.** The Tier 1a baseline script checked only
+the two accuracy criteria and reported **89/114** on the public leave-one-out panel. Restoring
+the PoseBusters gate reproduces the historical **84/114** on the same IDs. Applying the newer
+CIP stereo check as well leaves **80/114**. The earlier 89 should be disregarded wherever it
+appears. Three endpoints are therefore in play below, and each result names the one it uses:
+the historical 84/114, the stereo-checked 80/114, and 80/102 over initially valid poses only.
 
-**Resampling.** §5 claims that where the medoid fails, no sample in the ensemble is correct.
-That claim carries weight in this report and deserves a direct attempt at falsification rather
-than an argument from mechanism. `tier2_resample_probe.py` samples failing LOO targets far
-deeper, with a pre-registered kill criterion.
+**Protein-field refinement of our own poses — rejected.** Six arms over (position-restraint
+slack, van der Waals fraction). The pre-registered confirmatory arm (0.50 Å, 0.85) gave **two
+fixes and zero losses against the historical 84/114, exact McNemar p = 0.50** — and a single
+fix once the comparison is restricted to the 102 poses that were already valid. Four further
+arms reproduced the same two cases. The aggressive arm (1.00 Å, 0.85) **lost five existing successes**, which disproves the
+earlier claim that the validity guards make regression impossible. Decisively: **zero of the
+21 valid, numerically scored misses became hits in any arm.** Both fixes were cases that were
+already geometrically correct and failing on validity or assignment, not pose corrections.
 
-**Fine-tuning.** The offline package is built and validated but was never run. We judge it the
-wrong lever for this challenge: the qualitative defect that justified it (§6c) turned out to be
-repairable post-hoc for zero GPU cost, KR LAB Bio measured a +5.2 backtest gain decaying to
-+0.5 live on this exact target, and the one disclosed pure Protenix fine-tune on the board
-scores 69.5%, below this entry.
+**Higher-compute inference — rejected.** Replaying the *production* selector over 2,850
+standard and 2,850 higher-compute archived samples gives **84 → 81** (two fixes, five losses).
+An earlier 82 → 84 reading came from comparing ligand centroids after fitting one chain; the
+selector we actually ship compares ligand atoms with symmetry handling after fitting both.
+Filtering archived samples for stereochemistry before selection gives 83 → 77. The deeper
+fresh-sampling probe the previous §9 proposed was not run: its own pre-registered criterion
+turned out to be satisfiable from the archive, because four of the five nearest scored misses
+already contain a valid hit among the samples we had.
+
+**Cross-family consensus — rejected as a simple rule.** Choosing the closer member of a
+cross-family pair agreeing within 1.2 Å gave **4/23 → 2/23 with no fixes** on the later
+targets. In the two recoverable cases the two families agreed within 0.32 Å and 0.24 Å and
+*both were wrong*. With 625 possible pairs per case, coincidental agreement is easy to mistake
+for corroboration. Measuring unique coverage first would have been the cheaper order: across
+both 25-sample pools the best achievable result on the nine later active-site fragments rises
+from four to six, and in the 14 remote or peripheral cases neither family has a hit anywhere.
+
+**Fragment selection from public-series support — rejected.** Our best diagnosis is that the
+opportunity is concentrated in small compounds: among 101 valid, scored public examples there
+are ten misses for which at least one archived sample passes every check, and **nine of the ten
+are fragments**. We pre-registered a rule to exploit that: prefer a minority prediction whose
+ligand centroid sits within 2 Å of the centroids of the three most similar public analogues,
+in a shared 29HN frame, on an absolute support gain of 0.20. Result on 114 targets: **zero
+fixes, one loss, three neutral switches, 80 → 79**, net −0.88 pp with a scaffold-group
+bootstrap interval of [−2.83, 0.00]. On one target the incumbent was correct at 1.29 Å with
+support 0.00 and the rule moved 6.1 Å to a pose with *perfect* support that is 6.25 Å wrong.
+Two structural limits matter as much as the outcome: excluding the target's own Murcko
+scaffold removes exactly the nearest neighbours of a fragment, so only **8 of 30** fragments
+had enough analogues to decide at all, and only three of the ten recoverable misses were
+reachable. The ceiling was three fixes where roughly thirteen per hundred would be needed to
+contend.
+
+**Fine-tuning — still not run, and still our judgement that it is the wrong lever.** The
+qualitative defect that justified it (§6c) turned out to be repairable post-hoc for zero GPU
+cost, KR LAB Bio measured a +5.2 backtest gain decaying to +0.5 live on this exact target, and
+the one disclosed pure Protenix fine-tune on the board scores 69.5%, below this entry. The
+offline package also proposes early stopping on the same folds used to judge success, which
+would need a separate inner validation split before the result could be believed.
+
+**What we would do with a fresh panel.** Measure unique coverage from each candidate source
+before spending compute on it; compare *interaction patterns* rather than ligand centroids for
+series evidence; group related compounds across folds; and require a positive lower bound on
+untouched data, counting losses on previously successful predictions, before adopting anything.

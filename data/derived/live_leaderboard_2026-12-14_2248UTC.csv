@@ -1,0 +1,96 @@
+Rank,Username,Success Rate (%),Submitted,Model Report Link,LDDT-PLI (mean),BiSyRMSD (mean),LDDT-LP (mean),Successes,PoseBusters Successes,LDDT-PLI Successes,BiSyRMSD Successes,Proprietary Data,Open Code
+1,stardust,83.0,2026-12-13 10:56 UTC,Not submitted,0.907,1.1431,0.989,166,200,172,166,No,No
+2,DaBa,81.0,2026-12-14 20:05 UTC,Not submitted,0.8814,1.3515,0.9807,162,200,168,162,No,No
+3,emsciage,81.0,2026-12-14 14:45 UTC,Not submitted,0.8703,1.3707,0.9782,162,200,169,162,No,No
+4,samoelith,79.5,2026-11-28 02:26 UTC,Not submitted,0.873,1.4322,0.9779,159,200,165,159,No,No
+5,avocado-toast,79.0,2026-12-14 11:46 UTC,Not submitted,0.874,1.3805,0.9828,158,200,168,158,No,No
+6,iam,78.0,2026-12-14 20:38 UTC,Not submitted,0.8636,1.4478,0.9739,156,200,163,156,No,No
+7,zap!,77.5,2026-12-14 10:31 UTC,Not submitted,0.8753,1.3768,0.9845,155,200,164,155,No,No
+8,zhangzhan394340606,77.5,2026-12-14 10:48 UTC,https://huggingface.co/zhangzhan394340606/openbind-bc1-method-report,0.8636,1.5564,0.9762,155,200,159,155,No,No
+9,Cheminfo,77.0,2026-12-14 21:18 UTC,Not submitted,0.8625,1.5084,0.983,154,200,162,155,No,No
+10,harrypotta,76.0,2026-12-07 02:51 UTC,Not submitted,0.8636,1.473,0.9797,152,200,162,152,No,No
+11,JQK,75.0,2026-12-14 18:07 UTC,Not submitted,0.8507,1.5882,0.9777,150,200,159,150,No,No
+12,nova,74.5,2026-12-14 22:06 UTC,Not submitted,0.8554,1.556,0.9791,149,200,157,150,No,No
+13,tether-triad,74.0,2026-12-04 01:20 UTC,Not submitted,0.8594,1.5845,0.9764,148,200,160,148,No,No
+14,PoseHarbor,74.0,2026-12-11 03:25 UTC,Not submitted,0.8544,1.5505,0.9774,148,200,161,148,No,No
+15,salk,73.5,2026-11-24 16:35 UTC,Not submitted,0.8287,2.305,0.9347,147,191,155,149,No,No
+16,Muj-Yousufi,73.0,2026-12-14 20:06 UTC,https://claude.ai/artifact/8facTW1cbvrSWJTWwG4hQK,0.8492,1.6215,0.9785,146,200,155,146,No,No
+17,KR LAB Bio,72.5,2026-12-04 14:46 UTC,https://huggingface.co/krho/openbind-bc1-method-report,0.8512,1.5697,0.9785,145,200,161,145,No,No
+18,silicocure.com,72.5,2026-12-14 18:36 UTC,Not submitted,0.8501,1.5713,0.9791,145,200,157,145,No,No
+19,Golden_Eagle,72.5,2026-12-06 19:23 UTC,https://huggingface.co/John-Burden/Open_Fold_Challenge,0.8488,1.5875,0.9788,145,200,155,145,No,No
+20,tiprlab,72.5,2026-12-11 14:01 UTC,Not submitted,0.8407,1.6689,0.9731,145,200,155,145,No,No
+21,gmE0,72.5,2026-12-14 14:04 UTC,Not submitted,0.8406,1.5826,0.9724,145,200,152,145,No,No
+22,biocomputing-CNB,72.0,2026-12-14 21:54 UTC,Not submitted,0.8528,1.5981,0.98,144,200,157,147,No,No
+23,kent104,71.5,2026-11-28 22:08 UTC,Not submitted,0.8399,1.7078,0.9743,143,199,153,143,No,No
+24,renorm-si,71.0,2026-12-13 01:37 UTC,Not submitted,0.8453,1.6299,0.9784,142,200,154,142,No,No
+25,avaliev,70.5,2026-12-14 22:23 UTC,https://github.com/Rebell-Leader/openbind-blind-challenge-1/blob/main/METHODS_REPORT.md,0.8402,1.663,0.9781,141,200,154,141,No,Yes
+26,Boltz1,70.5,2026-12-14 05:26 UTC,https://gist.github.com/Ankith116/115c40089f6f55a06596b9ff8d2778ea,0.8322,1.9104,0.9663,141,198,155,141,No,No
+27,scient.ing,70.5,2026-12-14 14:04 UTC,Not submitted,0.8317,1.7294,0.9737,141,200,153,142,No,No
+28,discoverybytes,70.5,2026-12-14 13:23 UTC,Not submitted,0.8271,1.7609,0.9761,141,200,154,141,No,No
+29,dungeon_dwellers,70.0,2026-12-10 16:52 UTC,Not submitted,0.838,1.6874,0.9705,140,200,153,140,No,No
+30,sai kiran,70.0,2026-12-11 12:28 UTC,https://gist.github.com/Ankith116/d1b1972efa2070a839eef78503a07ea2,0.8354,1.856,0.9732,140,200,157,140,No,No
+31,wgaussian,69.5,2026-11-11 14:15 UTC,Not submitted,0.8461,1.6857,0.9773,139,200,155,139,No,No
+32,sardism,69.5,2026-12-12 19:51 UTC,https://github.com/sardism/OpenBindZika,0.8344,1.7175,0.9778,139,200,150,139,No,Yes
+33,Scigantic,69.5,2026-11-25 12:46 UTC,https://scigantic.com/sample/chem-openbind-structures,0.828,2.1312,0.9522,139,194,150,140,No,Yes
+34,bindmaster,68.5,2026-11-25 16:43 UTC,Not submitted,0.777,3.479,0.8726,137,178,144,137,No,No
+35,ryanlinhvu,67.0,2026-11-26 05:21 UTC,Not submitted,0.8369,1.6791,0.978,134,200,148,134,No,No
+36,GiantWizard,67.0,2026-12-02 05:58 UTC,Not submitted,0.8359,1.7412,0.9739,134,199,152,134,No,No
+37,Cervantes,66.5,2026-12-12 16:42 UTC,Not submitted,0.8138,1.9387,0.9653,133,199,146,133,No,No
+38,sleeper,66.5,2026-12-01 11:56 UTC,Not submitted,0.7954,2.51,0.9383,133,192,150,133,No,No
+39,PlayMolecule,66.5,2026-12-14 21:11 UTC,Not submitted,0.7807,1.8763,0.8697,133,199,143,136,No,No
+40,raccoon,66.0,2026-12-04 11:38 UTC,Not submitted,0.8243,2.1189,0.9622,132,195,146,132,No,No
+41,Ron,66.0,2026-12-14 18:13 UTC,Not submitted,0.794,1.9499,0.9622,132,200,141,135,No,No
+42,GAGA,66.0,2026-11-19 02:23 UTC,Not submitted,0.742,4.3991,0.8213,132,167,141,132,No,No
+43,ruebenkadosh,65.5,2026-11-07 18:15 UTC,Not submitted,0.7975,2.5516,0.934,131,191,142,131,No,No
+44,gmA0,64.5,2026-11-30 11:37 UTC,Not submitted,0.8012,2.461,0.9377,129,192,146,129,No,No
+45,AmadeusBio,64.5,2026-10-29 09:44 UTC,Not submitted,0.7632,3.409,0.8882,129,181,139,129,No,No
+46,KalenJosifovski,64.0,2026-12-13 23:45 UTC,Not submitted,0.7911,2.1663,0.9678,128,199,137,128,No,No
+47,mx,63.0,2026-12-14 17:40 UTC,https://github.com/heyyyimmax/openbind-zika-pose-trust/blob/main/REPORT.md,0.7917,2.0407,0.9741,126,200,134,127,No,Yes
+48,TOMMY,63.0,2026-11-25 15:24 UTC,Not submitted,0.7642,3.4299,0.8802,126,180,139,126,No,No
+49,modeling1213,61.5,2026-10-16 23:31 UTC,Not submitted,0.7936,2.0177,0.9768,123,200,136,124,No,No
+50,xtzhang,61.0,2026-11-13 06:25 UTC,Not submitted,0.7919,2.4734,0.9256,122,194,136,122,No,No
+51,mwaqarsikandar,61.0,2026-11-22 06:44 UTC,Not submitted,0.7784,2.0438,0.964,122,200,133,125,No,No
+52,HJBM2,60.5,2026-10-27 23:06 UTC,Not submitted,0.7896,2.2345,0.9623,121,197,136,122,No,No
+53,baseline-OpenBind-0,59.5,2026-10-13 15:24 UTC,https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial/blob/main/baseline-docs/OPENBIND0_REPORT.md,0.7461,3.2469,0.9069,119,187,134,119,No,Yes
+54,TeamPrescience,59.0,2026-11-26 05:14 UTC,Not submitted,0.7253,3.7769,0.8769,118,180,126,118,No,No
+55,Singam,58.5,2026-11-17 09:18 UTC,Not submitted,0.788,2.0644,0.9715,117,200,130,121,No,No
+56,something something drug discovery,58.5,2026-11-15 15:53 UTC,Not submitted,0.7765,2.1739,0.9713,117,200,126,117,No,No
+57,poserank_router,58.5,2026-11-11 05:42 UTC,https://huggingface.co/sayoubjr/openbind-bc1-method-report,0.7523,2.4806,0.9593,117,199,129,117,No,No
+58,Asidsal11,58.0,2026-11-11 22:23 UTC,Not submitted,0.7261,3.925,0.8558,116,177,126,116,No,No
+59,JosephHuang73,58.0,2026-11-24 17:08 UTC,Invalid link,0.7174,3.9896,0.8554,116,177,130,116,No,No
+60,matrics,57.0,2026-12-09 13:22 UTC,Not submitted,0.6814,4.7284,0.814,114,169,119,114,No,No
+61,Silly Simon,56.5,2026-11-11 17:39 UTC,Not submitted,0.726,3.5428,0.8881,113,183,123,113,No,No
+62,akacwj,56.5,2026-11-07 00:34 UTC,Not submitted,0.6874,4.1749,0.872,113,179,117,113,No,No
+63,Vinardock_team,56.0,2026-12-14 10:55 UTC,https://github.com/rquiroga7/openbind-bc1-vinardock-method/,0.7741,2.3338,0.9662,112,199,129,112,No,Yes
+64,leowf,56.0,2026-11-23 10:36 UTC,https://github.com/leopoldwolff-commits/openbind-blind-challenge,0.6962,4.2767,0.8538,112,176,124,113,No,Yes
+65,pampus,55.5,2026-11-11 07:50 UTC,Not submitted,0.6802,4.917,0.8092,111,166,122,111,No,No
+66,ZIKAV-Dock,54.5,2026-12-14 04:29 UTC,Not submitted,0.7512,2.2437,0.9525,109,200,119,109,No,No
+67,Manas02,54.5,2026-11-18 19:53 UTC,Not submitted,0.7011,2.9536,0.964,109,200,116,113,No,No
+68,srx,54.0,2026-11-07 07:22 UTC,Not submitted,0.6987,4.1856,0.8553,108,177,120,109,No,No
+69,Preservea,53.5,2026-10-27 17:07 UTC,https://huggingface.co/Preservea/Zika/upload/main,0.7223,2.5187,0.964,107,200,113,108,No,No
+70,slime-swarm,49.0,2026-12-14 15:30 UTC,Invalid link,0.7629,2.2967,0.9592,98,199,114,101,No,No
+71,Luc Ferrari - Cycle Des Souvenirs (1995-2000) - Exploitation Des Concepts No 2 [FULL ALBUM] (2002),49.0,2026-12-14 12:11 UTC,Not submitted,0.7566,2.2887,0.9502,98,200,112,99,No,No
+72,abdullah-pharmd,49.0,2026-12-04 15:41 UTC,https://github.com/abdullah-pharmd/CD36-FFAR4-GLP1-Discovery/blob/main/openbind_challenge1_v2/METHOD_REPORT_V2.md,0.6935,2.9955,0.9547,98,198,109,100,No,Yes
+73,Starwing D,48.5,2026-12-08 13:45 UTC,Not submitted,0.7603,2.2245,0.9594,97,200,111,99,No,No
+74,baseline-AlphaFold3,47.5,2026-10-13 15:25 UTC,https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial/blob/main/baseline-docs/ALPHAFOLD3_REPORT.md,0.6875,4.0429,0.887,95,183,120,95,No,Yes
+75,quantumdolphin,47.0,2026-10-30 14:04 UTC,Not submitted,0.6312,5.9977,0.75,94,155,109,95,No,No
+76,BindWright,45.0,2026-12-14 17:46 UTC,Not submitted,0.693,2.9803,0.9563,90,198,103,91,No,No
+77,baseline-gnina,44.5,2026-10-13 09:59 UTC,https://github.com/OpenBind-Consortium/openbind-blind-challenge-baseline,0.7028,2.7812,0.959,89,199,101,90,No,Yes
+78,fingercross,43.0,2026-11-09 13:41 UTC,Not submitted,0.5988,5.283,0.8698,86,179,92,86,No,No
+79,shangmeili,31.0,2026-11-02 02:32 UTC,Not submitted,0.5695,4.7149,0.942,62,196,73,62,No,No
+80,baseline-boltz2,29.5,2026-10-13 15:23 UTC,https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial/blob/main/baseline-docs/BOLTZ2_REPORT.md,0.5162,6.1001,0.8493,59,177,67,60,No,Yes
+81,lfisher596,29.5,2026-12-01 17:14 UTC,https://drive.google.com/file/d/1K7S43nQGKkl4xD1kqlXMDzFK1WByVyqd/view?usp=drivesdk,0.4928,6.9291,0.8205,59,171,67,59,No,No
+82,garima,29.0,2026-12-14 10:51 UTC,Not submitted,0.4935,7.0565,0.7909,58,165,64,58,No,No
+83,momo00798,28.5,2026-10-16 16:33 UTC,Not submitted,0.5668,4.3087,0.9348,57,194,63,61,No,No
+84,K1llerQueen,28.5,2026-12-03 11:31 UTC,Not submitted,0.4874,6.7214,0.8154,57,170,65,57,No,No
+85,baseline-smina,27.0,2026-10-13 09:59 UTC,https://github.com/OpenBind-Consortium/openbind-blind-challenge-baseline,0.5975,3.7534,0.964,54,200,63,55,No,Yes
+86,alpalbayrak,27.0,2026-12-06 15:44 UTC,https://github.com/alpalbayrak91-boop/molaudit-ci/blob/main/docs/OPENBIND_ZIKA_V1_1_METHOD_REPORT.md,0.3338,11.9755,0.4328,54,90,58,54,No,Yes
+87,smina-openmm-refine,26.5,2026-11-10 18:49 UTC,https://github.com/igoreduardoai/openbind-blind-challenge-1-methods,0.5819,3.9867,0.9544,53,198,60,53,No,Yes
+88,coldc001,20.5,2026-11-30 12:47 UTC,Not submitted,0.5464,4.1611,0.9592,41,199,46,42,No,No
+89,Trial123,12.0,2026-12-11 06:21 UTC,Not submitted,0.246,10.0339,0.5783,24,200,25,24,No,No
+90,mrlick,9.5,2026-12-11 05:10 UTC,Not submitted,0.4513,6.4799,0.7799,19,171,25,19,No,No
+91,auxfield,0.0,2026-12-09 03:37 UTC,https://qiviut.auxfield.com,0.2136,7.6723,0.964,0,200,0,0,No,No
+92,Mukuhlani,0.0,2026-11-01 18:33 UTC,Not submitted,0.1743,8.7227,0.9592,0,199,0,0,No,No
+93,Goodnight,0.0,2026-12-06 13:37 UTC,Not submitted,0.019,19.417,0.0344,0,7,0,0,No,No
+94,holonomic,0.0,2026-12-10 22:48 UTC,Not submitted,0.0144,19.6501,0.0181,0,4,0,0,No,No
+95,Novel,0.0,2026-11-11 21:50 UTC,https://github.com/OpenADMET/OpenBind-Challenge-1-Tutorial,0.0081,19.6903,0.019,0,4,0,0,No,No
